@@ -23,94 +23,6 @@
     <icon src="https://imageresizer.static9.net.au/cG4xwjSyWXQkB5QretMn72K34tw=/120x0/smart/https%3A%2F%2Fs3-ap-southeast-2.amazonaws.com%2Fnine-tvmg-images-prod%2F18%2F77%2F83%2F75%2F71%2F1877837571.png" />
     <url>http://www.epgshare01.online</url>
   </channel>
-  <programme start="20261217020000 +0800" stop="20261217050000 +0800" channel="SkyRacing1.au">
-    <title lang="en">LIVE: Sky Racing 1 Early Morning</title>
-    <desc lang="en">Thoroughbreds from Mahoning Valley, Turf Paradise, Kempton, Dundalk, San Isidro.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/95/68/03/17/70/07/87/72/17/3/9568031770078772173?resolution=360x245" />
-    <episode-num system="onscreen">S26 E351</episode-num>
-    <rating system="AU">
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261217050000 +0800" stop="20261217060000 +0800" channel="SkyRacing1.au">
-    <title lang="en">LIVE: Sky Racing 1 Race Morning</title>
-    <desc lang="en">Greyhound Racing from Shepparton.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/10/72/12/17/08/89/91/68/66/05/10721217088991686605?resolution=360x245" />
-    <episode-num system="onscreen">S26 E351</episode-num>
-    <rating system="AU">
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261217060000 +0800" stop="20261217070000 +0800" channel="SkyRacing1.au">
-    <title lang="en">LIVE: Racing Xtra</title>
-    <desc lang="en">Lewis Willoughby and Nick Berney break down racing and sport each weekday with the latest odds, moves and betting insights.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/12/88/77/32/46/11/73/78/96/85/12887732461173789685?resolution=360x245" />
-    <episode-num system="onscreen">S26 E351</episode-num>
-    <rating system="AU">
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261217070000 +0800" stop="20261217090000 +0800" channel="SkyRacing1.au">
-    <title lang="en">LIVE: Sky Racing 1 Race Morning</title>
-    <desc lang="en">Greyhound Racing from Shepparton.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/10/72/12/17/08/89/91/68/66/05/10721217088991686605?resolution=360x245" />
-    <episode-num system="onscreen">S26 E351</episode-num>
-    <rating system="AU">
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261217090000 +0800" stop="20261217150000 +0800" channel="SkyRacing1.au">
-    <title lang="en">LIVE: Sky Racing 1 Race Day</title>
-    <desc lang="en">Thoroughbreds from Gosford, Queanbeyan, Seymour, Rockhampton, Pinjarra, Mahoning Valley, Turf Paradise, Kempton, Dundalk, San Isidro; Greyhound Racing from Richmond Straight, Casino, Shepparton, Shepparton Extra, Warragul, Q Straight, Mount Gambier; Harness Racing from Redcliffe.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/43/80/24/67/37/28/10/09/61/3/4380246737281009613?resolution=360x245" />
-    <episode-num system="onscreen">S26 E351</episode-num>
-    <rating system="AU">
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261217150000 +0800" stop="20261217190000 +0800" channel="SkyRacing1.au">
-    <title lang="en">LIVE: Sky Racing 1 Race Night</title>
-    <desc lang="en">Thoroughbreds from Seymour, Rockhampton, Pinjarra, Pau; Greyhound Racing from Casino, Gosford, Gunnedah, Warragul, Sandown Park, Warrnambool, Q2 Parklands, Angle Park, Mandurah, Hobart; Harness Racing from Penrith, Kilmore.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/16/19/75/81/11/06/55/47/54/05/16197581110655475405?resolution=360x245" />
-    <episode-num system="onscreen">S26 E351</episode-num>
-    <rating system="AU">
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261217190000 +0800" stop="20261217210000 +0800" channel="SkyRacing1.au">
-    <title lang="en">LIVE: Sky Racing 1 Late Night</title>
-    <desc lang="en">Thoroughbreds from Lingfield, Ffos Las, Exeter, Izmir, Pau; Greyhound Racing from Gosford, Gunnedah, Sandown Park, Warrnambool, Q2 Parklands, Angle Park, Mandurah, Hobart, Warrnambool Extra, Nottingham, Kinsley; Harness Racing from Vincennes.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/13/60/14/02/15/86/94/15/72/61/13601402158694157261?resolution=360x245" />
-    <episode-num system="onscreen">S26 E351</episode-num>
-    <rating system="AU">
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261217210000 +0800" stop="20261218020000 +0800" channel="SkyRacing1.au">
-    <title lang="en">LIVE: Sky Racing 1 Late Night</title>
-    <desc lang="en">Thoroughbreds from Bahrain, Lingfield, Ffos Las, Exeter, Chelmsford City, Izmir, Pau, Deauville; Greyhound Racing from Mandurah, Valley, Nottingham, Kinsley, Central Park, Dunstall Park Extra; Harness Racing from Vincennes.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/13/60/14/02/15/86/94/15/72/61/13601402158694157261?resolution=360x245" />
-    <episode-num system="onscreen">S26 E351</episode-num>
-    <rating system="AU">
-      <value>PG</value>
-    </rating>
-  </programme>
   <programme start="20261218020000 +0800" stop="20261218050000 +0800" channel="SkyRacing1.au">
     <title lang="en">LIVE: Sky Racing 1 Early Morning</title>
     <desc lang="en">Thoroughbreds from Belmont Park, Tampa Bay Downs, Chelmsford City, Hipodromo, Gulfstream Park.</desc>
@@ -485,57 +397,68 @@
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261217020000 +0800" stop="20261217050000 +0800" channel="SkyRacing2.au">
-    <title lang="en">LIVE: Sky Racing 2 Early Morning</title>
-    <desc lang="en">Greyhound Racing from Harlow, Yarmouth, Romford, Dunstall Park.</desc>
+  <programme start="20261222210000 +0800" stop="20261223020000 +0800" channel="SkyRacing1.au">
+    <title lang="en">LIVE: Sky Racing 1 Late Night</title>
+    <desc lang="en">Thoroughbreds from Sedgefield, Wolverhampton Extra, Adana, Antalya, Pau, Pornichet-La Baule; Greyhound Racing from Mandurah, Tralee, Valley, Sheffield, Newcastle, Romford, Monmore; Harness Racing from Vincennes.</desc>
     <date>2026</date>
     <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/10/43/27/22/82/98/18/62/49/25/10432722829818624925?resolution=360x245" />
-    <episode-num system="onscreen">S26 E351</episode-num>
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/13/60/14/02/15/86/94/15/72/61/13601402158694157261?resolution=360x245" />
+    <episode-num system="onscreen">S26 E356</episode-num>
     <rating system="AU">
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261217050000 +0800" stop="20261217090000 +0800" channel="SkyRacing2.au">
-    <title lang="en">LIVE: Sky Racing 2 Race Morning</title>
-    <desc lang="en">Thoroughbreds from Charles Town, Remington Park; Greyhound Racing from Harlow, Yarmouth, Romford, Dunstall Park; Harness Racing from Northfield Park, Yonkers, Flamboro Downs.</desc>
+  <programme start="20261223020000 +0800" stop="20261223050000 +0800" channel="SkyRacing1.au">
+    <title lang="en">LIVE: Sky Racing 1 Early Morning</title>
+    <desc lang="en">Thoroughbreds from Mahoning Valley, Tampa Bay Downs, Turf Paradise, Wolverhampton.</desc>
     <date>2026</date>
     <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/10/41/94/76/20/38/51/37/86/53/10419476203851378653?resolution=360x245" />
-    <episode-num system="onscreen">S26 E351</episode-num>
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/95/68/03/17/70/07/87/72/17/3/9568031770078772173?resolution=360x245" />
+    <episode-num system="onscreen">S26 E357</episode-num>
     <rating system="AU">
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261217090000 +0800" stop="20261217150000 +0800" channel="SkyRacing2.au">
-    <title lang="en">LIVE: Sky Racing 2 Race Day</title>
-    <desc lang="en">Thoroughbreds from Charles Town, Remington Park, Hanshin Urban Keiba, Kawasaki; Greyhound Racing from Mount Gambier, Harlow, Yarmouth, Romford, Dunstall Park; Harness Racing from Northfield Park, Yonkers, Flamboro Downs.</desc>
+  <programme start="20261223050000 +0800" stop="20261223090000 +0800" channel="SkyRacing1.au">
+    <title lang="en">LIVE: Sky Racing 1 Race Morning</title>
+    <desc lang="en">Thoroughbreds from Ashburton, Gavea; Greyhound Racing from Traralgon, Murray Bridge Straight.</desc>
     <date>2026</date>
     <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/13/31/53/88/60/41/46/69/71/17/13315388604146697117?resolution=360x245" />
-    <episode-num system="onscreen">S26 E351</episode-num>
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/10/72/12/17/08/89/91/68/66/05/10721217088991686605?resolution=360x245" />
+    <episode-num system="onscreen">S26 E357</episode-num>
     <rating system="AU">
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261217150000 +0800" stop="20261217210000 +0800" channel="SkyRacing2.au">
-    <title lang="en">LIVE: Sky Racing 2 Race Night</title>
-    <desc lang="en">Thoroughbreds from Ffos Las, Exeter, Kawasaki, Izmir; Greyhound Racing from Waterford, Sheffield, Nottingham, Kinsley.</desc>
+  <programme start="20261223090000 +0800" stop="20261223150000 +0800" channel="SkyRacing1.au">
+    <title lang="en">LIVE: Sky Racing 1 Race Day</title>
+    <desc lang="en">Thoroughbreds from Canterbury, Sandown, Ipswich, Strathalbyn, Ascot, Hobart, Ashburton, Mahoning Valley, Tampa Bay Downs, Turf Paradise, Wolverhampton, Gavea; Greyhound Racing from Taree, Traralgon, Traralgon Extra, Bendigo, Capalaba, Q1 Lakeside, Murray Bridge Straight; Harness Racing from Maryborough, Phar Lap.</desc>
     <date>2026</date>
     <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/12/72/08/02/40/55/57/62/44/77/12720802405557624477?resolution=360x245" />
-    <episode-num system="onscreen">S26 E351</episode-num>
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/43/80/24/67/37/28/10/09/61/3/4380246737281009613?resolution=360x245" />
+    <episode-num system="onscreen">S26 E357</episode-num>
     <rating system="AU">
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261217210000 +0800" stop="20261218020000 +0800" channel="SkyRacing2.au">
-    <title lang="en">LIVE: Sky Racing 2 Late Night</title>
-    <desc lang="en">Thoroughbreds from Bahrain, Tampa Bay, Ffos Las, Exeter, Gulfstream Park, Izmir, Antalya; Greyhound Racing from Waterford, Limerick, Sheffield, Nottingham, Kinsley, Central Park, Dunstall Park Extra.</desc>
+  <programme start="20261223150000 +0800" stop="20261223190000 +0800" channel="SkyRacing1.au">
+    <title lang="en">LIVE: Sky Racing 1 Race Night</title>
+    <desc lang="en">Thoroughbreds from Sandown, Ipswich, Strathalbyn, Ascot, Happy Valley; Greyhound Racing from Taree, Richmond, The Meadows, Ballarat, Rockhampton, Cannington, Harlow, Kilkenny; Harness Racing from Penrith, Mildura, Redcliffe, Bordeaux.</desc>
     <date>2026</date>
     <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/10/99/15/66/39/90/49/18/82/53/10991566399049188253?resolution=360x245" />
-    <episode-num system="onscreen">S26 E351</episode-num>
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/16/19/75/81/11/06/55/47/54/05/16197581110655475405?resolution=360x245" />
+    <episode-num system="onscreen">S26 E357</episode-num>
+    <rating system="AU">
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20261223190000 +0800" stop="20261223210000 +0800" channel="SkyRacing1.au">
+    <title lang="en">LIVE: Sky Racing 1 Late Night</title>
+    <desc lang="en">Thoroughbreds from Happy Valley, Istanbul, Deauville; Greyhound Racing from Richmond, The Meadows, Rockhampton, Cannington, Ballarat Extra, Harlow, Kilkenny, Monmore, Nottingham, Kinsley; Harness Racing from Penrith, Redcliffe, Bordeaux.</desc>
+    <date>2026</date>
+    <category lang="en">Sport</category>
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/13/60/14/02/15/86/94/15/72/61/13601402158694157261?resolution=360x245" />
+    <episode-num system="onscreen">S26 E357</episode-num>
     <rating system="AU">
       <value>PG</value>
     </rating>
@@ -740,7 +663,7 @@
   </programme>
   <programme start="20261221150000 +0800" stop="20261221210000 +0800" channel="SkyRacing2.au">
     <title lang="en">LIVE: Sky Racing 2 Race Night</title>
-    <desc lang="en">Thoroughbreds from Musselburgh, Huntingdon, Taunton, Bursa; Greyhound Racing from Grafton, Ballarat Extra, Harlow, Youghal, Dunstall Park, Romford.</desc>
+    <desc lang="en">Thoroughbreds from Musselburgh, Huntingdon, Taunton, Urawa, Bursa, Deauville; Greyhound Racing from Grafton, Ballarat Extra, Harlow, Youghal, Dunstall Park, Romford; Harness Racing from Argentan.</desc>
     <date>2026</date>
     <category lang="en">Sport</category>
     <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/12/72/08/02/40/55/57/62/44/77/12720802405557624477?resolution=360x245" />
@@ -751,7 +674,7 @@
   </programme>
   <programme start="20261221210000 +0800" stop="20261222020000 +0800" channel="SkyRacing2.au">
     <title lang="en">LIVE: Sky Racing 2 Late Night</title>
-    <desc lang="en">Thoroughbreds from Mahoning Valley Extra, Musselburgh, Huntingdon, Taunton, Club Hipico Santiago, Bursa, Sanliurfa; Greyhound Racing from Harlow, Youghal, Doncaster, Dunstall Park, Romford, Monmore, Sunderland, Central Park.</desc>
+    <desc lang="en">Thoroughbreds from Mahoning Valley Extra, Musselburgh, Huntingdon, Taunton, Club Hipico Santiago, Bursa, Sanliurfa, Deauville; Greyhound Racing from Harlow, Youghal, Doncaster, Dunstall Park, Romford, Monmore, Sunderland, Central Park; Harness Racing from Argentan.</desc>
     <date>2026</date>
     <category lang="en">Sport</category>
     <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/10/99/15/66/39/90/49/18/82/53/10991566399049188253?resolution=360x245" />
@@ -784,7 +707,7 @@
   </programme>
   <programme start="20261222090000 +0800" stop="20261222150000 +0800" channel="SkyRacing2.au">
     <title lang="en">LIVE: Sky Racing 2 Race Day</title>
-    <desc lang="en">Thoroughbreds from Hanshin Urban Keiba, Nagoya, Urawa; Greyhound Racing from Horsham Extra, Harlow, Yarmouth, Nottingham; Harness Racing from Mohawk, Western Fair.</desc>
+    <desc lang="en">Thoroughbreds from Hanshin Urban Keiba, Nagoya, Urawa; Greyhound Racing from Horsham, Gosford, Harlow, Yarmouth, Nottingham; Harness Racing from Mohawk, Western Fair.</desc>
     <date>2026</date>
     <category lang="en">Sport</category>
     <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/13/31/53/88/60/41/46/69/71/17/13315388604146697117?resolution=360x245" />
@@ -795,7 +718,7 @@
   </programme>
   <programme start="20261222150000 +0800" stop="20261222210000 +0800" channel="SkyRacing2.au">
     <title lang="en">LIVE: Sky Racing 2 Race Night</title>
-    <desc lang="en">Thoroughbreds from Sedgefield, Lingfield, Adana; Greyhound Racing from Tralee, Sheffield, Newcastle.</desc>
+    <desc lang="en">Thoroughbreds from Sedgefield, Lingfield, Urawa, Adana, Pau, Fairview; Greyhound Racing from Gosford, Mandurah, Darwin, Tralee, Sheffield, Newcastle; Harness Racing from Vincennes.</desc>
     <date>2026</date>
     <category lang="en">Sport</category>
     <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/12/72/08/02/40/55/57/62/44/77/12720802405557624477?resolution=360x245" />
@@ -804,340 +727,57 @@
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261217003000 +0800" stop="20261217010000 +0800" channel="SkyThoroughbredCentral.au">
-    <title lang="en">It's Gold Encore</title>
-    <desc lang="en">Beyond the glamour &amp; past the finish line lies the real heart of racing, where every story is worth it's weight in gold. Hosted by Julie Snook. It's Gold looks at the people behind Australia's racing industry - the trainers, owners, jockeys, and characters who gice the sport it's personality..</desc>
-    <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/10/91/54/35/79/33/08/38/80/10/10915435793308388010?resolution=360x245" />
-    <episode-num system="onscreen">S26 E14</episode-num>
-    <rating system="AU">
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261217010000 +0800" stop="20261217013000 +0800" channel="SkyThoroughbredCentral.au">
-    <title lang="en">Racing Replay - Ipswich</title>
-    <desc lang="en">Ipswich. Highlights of Thoroughbred racing from Ipswich.</desc>
+  <programme start="20261222210000 +0800" stop="20261223020000 +0800" channel="SkyRacing2.au">
+    <title lang="en">LIVE: Sky Racing 2 Late Night</title>
+    <desc lang="en">Thoroughbreds from Mahoning Valley Extra, Tampa Bay Downs, Sedgefield, Lingfield, Adana, Antalya, Pau; Greyhound Racing from Mandurah, Tralee, Valley, Sheffield, Newcastle, Romford, Monmore; Harness Racing from Vincennes.</desc>
     <date>2026</date>
     <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/10/55/26/35/19/26/99/44/21/33/10552635192699442133?resolution=360x245" />
-    <episode-num system="onscreen">S26 E1</episode-num>
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/10/99/15/66/39/90/49/18/82/53/10991566399049188253?resolution=360x245" />
+    <episode-num system="onscreen">S26 E356</episode-num>
     <rating system="AU">
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261217013000 +0800" stop="20261217020000 +0800" channel="SkyThoroughbredCentral.au">
-    <title lang="en">Racing Replay - Ascot</title>
-    <desc lang="en">Ascot. Highlights of Thoroughbred racing from Ascot.</desc>
+  <programme start="20261223020000 +0800" stop="20261223050000 +0800" channel="SkyRacing2.au">
+    <title lang="en">LIVE: Sky Racing 2 Early Morning</title>
+    <desc lang="en">Greyhound Racing from Star Pelaw, Central Park, Sunderland, Limerick.</desc>
     <date>2026</date>
     <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/10/55/26/35/19/26/99/44/21/33/10552635192699442133?resolution=360x245" />
-    <episode-num system="onscreen">S26 E1</episode-num>
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/10/43/27/22/82/98/18/62/49/25/10432722829818624925?resolution=360x245" />
+    <episode-num system="onscreen">S26 E357</episode-num>
     <rating system="AU">
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261217020000 +0800" stop="20261217030000 +0800" channel="SkyThoroughbredCentral.au">
-    <title lang="en">Showcase Replay - Warwick Farm</title>
-    <desc lang="en">Warwick Farm. Highlights of Thoroughbred racing from Warwick Farm.</desc>
-    <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/47/14/98/55/65/44/66/50/77/3/4714985565446650773?resolution=360x245" />
-    <episode-num system="onscreen">S26 E1</episode-num>
-    <rating system="AU">
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261217030000 +0800" stop="20261217033000 +0800" channel="SkyThoroughbredCentral.au">
-    <title lang="en">Racing Replay - Ipswich</title>
-    <desc lang="en">Ipswich. Highlights of Thoroughbred racing from Ipswich.</desc>
+  <programme start="20261223050000 +0800" stop="20261223090000 +0800" channel="SkyRacing2.au">
+    <title lang="en">LIVE: Sky Racing 2 Race Morning</title>
+    <desc lang="en">Greyhound Racing from Murray Bridge Straight, Star Pelaw, Central Park, Sunderland, Limerick; Harness Racing from Western Fair, Northfield Park.</desc>
     <date>2026</date>
     <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/10/55/26/35/19/26/99/44/21/33/10552635192699442133?resolution=360x245" />
-    <episode-num system="onscreen">S26 E1</episode-num>
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/10/41/94/76/20/38/51/37/86/53/10419476203851378653?resolution=360x245" />
+    <episode-num system="onscreen">S26 E357</episode-num>
     <rating system="AU">
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261217033000 +0800" stop="20261217040000 +0800" channel="SkyThoroughbredCentral.au">
-    <title lang="en">Formline Extra Encore</title>
-    <desc lang="en">Know the contenders from the pretenders as our team of Sky Racing expert form analysts dissect tomorrow's meeting.</desc>
-    <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/16/58/57/92/96/33/25/25/53/77/16585792963325255377?resolution=360x245" />
-    <episode-num system="onscreen">S26 E16</episode-num>
-    <rating system="AU">
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261217040000 +0800" stop="20261217043000 +0800" channel="SkyThoroughbredCentral.au">
-    <title lang="en">Racing Replay - Ascot</title>
-    <desc lang="en">Ascot. Highlights of Thoroughbred racing from Ascot.</desc>
+  <programme start="20261223090000 +0800" stop="20261223150000 +0800" channel="SkyRacing2.au">
+    <title lang="en">LIVE: Sky Racing 2 Race Day</title>
+    <desc lang="en">Thoroughbreds from Hanshin Urban Keiba, Nagoya, Urawa; Greyhound Racing from Taree, Bendigo, Capalaba, Q1 Lakeside, Murray Bridge Straight, Bendigo Extra, Star Pelaw, Central Park, Sunderland, Limerick; Harness Racing from Phar Lap, Western Fair, Northfield Park.</desc>
     <date>2026</date>
     <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/10/55/26/35/19/26/99/44/21/33/10552635192699442133?resolution=360x245" />
-    <episode-num system="onscreen">S26 E1</episode-num>
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/13/31/53/88/60/41/46/69/71/17/13315388604146697117?resolution=360x245" />
+    <episode-num system="onscreen">S26 E357</episode-num>
     <rating system="AU">
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261217043000 +0800" stop="20261217050000 +0800" channel="SkyThoroughbredCentral.au">
-    <title lang="en">Racing Replay - Ipswich</title>
-    <desc lang="en">Ipswich. Highlights of Thoroughbred racing from Ipswich.</desc>
+  <programme start="20261223150000 +0800" stop="20261223210000 +0800" channel="SkyRacing2.au">
+    <title lang="en">LIVE: Sky Racing 2 Race Night</title>
+    <desc lang="en">Thoroughbreds from Urawa, Istanbul, Scottsville; Greyhound Racing from Taree, Nowra, Ballarat, Q1 Lakeside Extra, Cannington, Harlow, Kilkenny, Monmore, Nottingham, Kinsley; Harness Racing from Bordeaux.</desc>
     <date>2026</date>
     <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/10/55/26/35/19/26/99/44/21/33/10552635192699442133?resolution=360x245" />
-    <episode-num system="onscreen">S26 E1</episode-num>
-    <rating system="AU">
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261217050000 +0800" stop="20261217053000 +0800" channel="SkyThoroughbredCentral.au">
-    <title lang="en">It's Gold Encore</title>
-    <desc lang="en">Beyond the glamour &amp; past the finish line lies the real heart of racing, where every story is worth it's weight in gold. Hosted by Julie Snook. It's Gold looks at the people behind Australia's racing industry - the trainers, owners, jockeys, and characters who gice the sport it's personality..</desc>
-    <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/10/91/54/35/79/33/08/38/80/10/10915435793308388010?resolution=360x245" />
-    <episode-num system="onscreen">S26 E14</episode-num>
-    <rating system="AU">
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261217053000 +0800" stop="20261217060000 +0800" channel="SkyThoroughbredCentral.au">
-    <title lang="en">Racing Replay - Ascot</title>
-    <desc lang="en">Ascot. Highlights of Thoroughbred racing from Ascot.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/10/55/26/35/19/26/99/44/21/33/10552635192699442133?resolution=360x245" />
-    <episode-num system="onscreen">S26 E1</episode-num>
-    <rating system="AU">
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261217060000 +0800" stop="20261217070000 +0800" channel="SkyThoroughbredCentral.au">
-    <title lang="en">Showcase Replay - Warwick Farm</title>
-    <desc lang="en">Warwick Farm. Highlights of Thoroughbred racing from Warwick Farm.</desc>
-    <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/47/14/98/55/65/44/66/50/77/3/4714985565446650773?resolution=360x245" />
-    <episode-num system="onscreen">S26 E1</episode-num>
-    <rating system="AU">
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261217070000 +0800" stop="20261217073000 +0800" channel="SkyThoroughbredCentral.au">
-    <title lang="en">Racing Replay - Ipswich</title>
-    <desc lang="en">Ipswich. Highlights of Thoroughbred racing from Ipswich.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/10/55/26/35/19/26/99/44/21/33/10552635192699442133?resolution=360x245" />
-    <episode-num system="onscreen">S26 E1</episode-num>
-    <rating system="AU">
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261217073000 +0800" stop="20261217080000 +0800" channel="SkyThoroughbredCentral.au">
-    <title lang="en">Thoroughbreds Are Go Encore</title>
-    <desc lang="en">Caroline Searcy presents Thoroughbreds Are Go, promoting ex-racehorses into new lives away from the racetrack and assisting their new owners with expert advice on their ongoing care..</desc>
-    <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/13/70/12/91/31/38/97/68/47/29/13701291313897684729?resolution=360x245" />
-    <episode-num system="onscreen">S26 E3</episode-num>
-    <rating system="AU">
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261217080000 +0800" stop="20261217083000 +0800" channel="SkyThoroughbredCentral.au">
-    <title lang="en">Racing Replay - Ascot</title>
-    <desc lang="en">Ascot. Highlights of Thoroughbred racing from Ascot.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/10/55/26/35/19/26/99/44/21/33/10552635192699442133?resolution=360x245" />
-    <episode-num system="onscreen">S26 E1</episode-num>
-    <rating system="AU">
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261217083000 +0800" stop="20261217093000 +0800" channel="SkyThoroughbredCentral.au">
-    <title lang="en">Showcase Replay - Warwick Farm</title>
-    <desc lang="en">Warwick Farm. Highlights of Thoroughbred racing from Warwick Farm.</desc>
-    <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/47/14/98/55/65/44/66/50/77/3/4714985565446650773?resolution=360x245" />
-    <episode-num system="onscreen">S26 E1</episode-num>
-    <rating system="AU">
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261217093000 +0800" stop="20261217105000 +0800" channel="SkyThoroughbredCentral.au">
-    <title lang="en">LIVE: Thoroughbred Preview Live</title>
-    <desc lang="en">The most comprehensive form guide for today's racing, stay up to date with expert tips, exclusive ratings, strike rates and "black book" specials.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/12/01/23/62/77/11/86/59/33/53/12012362771186593353?resolution=360x245" />
-    <episode-num system="onscreen">S26 E351</episode-num>
-    <rating system="AU">
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261217105000 +0800" stop="20261217153000 +0800" channel="SkyThoroughbredCentral.au">
-    <title lang="en">LIVE: Sky Thoroughbred Central Race Day</title>
-    <desc lang="en">Thoroughbreds from Gosford, Queanbeyan, Rockhampton.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/16/32/32/17/78/87/96/40/25/49/16323217788796402549?resolution=360x245" />
-    <episode-num system="onscreen">S26 E351</episode-num>
-    <rating system="AU">
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261217153000 +0800" stop="20261217160000 +0800" channel="SkyThoroughbredCentral.au">
-    <title lang="en">LIVE: Formline Extra Live</title>
-    <desc lang="en">Know the contenders from the pretenders as our team of Sky Racing expert form analysts dissect tomorrow's meeting.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/74/07/45/72/00/31/05/97/36/1/7407457200310597361?resolution=360x245" />
-    <episode-num system="onscreen">S26 E351</episode-num>
-    <rating system="AU">
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261217160000 +0800" stop="20261217163000 +0800" channel="SkyThoroughbredCentral.au">
-    <title lang="en">Thoroughbreds Are Go Encore</title>
-    <desc lang="en">Caroline Searcy presents Thoroughbreds Are Go, promoting ex-racehorses into new lives away from the racetrack and assisting their new owners with expert advice on their ongoing care..</desc>
-    <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/13/70/12/91/31/38/97/68/47/29/13701291313897684729?resolution=360x245" />
-    <episode-num system="onscreen">S26 E3</episode-num>
-    <rating system="AU">
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261217163000 +0800" stop="20261217170000 +0800" channel="SkyThoroughbredCentral.au">
-    <title lang="en">It's Gold Encore</title>
-    <desc lang="en">Beyond the glamour &amp; past the finish line lies the real heart of racing, where every story is worth it's weight in gold. Hosted by Julie Snook. It's Gold looks at the people behind Australia's racing industry - the trainers, owners, jockeys, and characters who gice the sport it's personality..</desc>
-    <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/10/91/54/35/79/33/08/38/80/10/10915435793308388010?resolution=360x245" />
-    <episode-num system="onscreen">S26 E14</episode-num>
-    <rating system="AU">
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261217170000 +0800" stop="20261217173000 +0800" channel="SkyThoroughbredCentral.au">
-    <title lang="en">Racing Replay - Gosford</title>
-    <desc lang="en">Gosford. Highlights of Thoroughbred racing from Gosford.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/10/55/26/35/19/26/99/44/21/33/10552635192699442133?resolution=360x245" />
-    <episode-num system="onscreen">S26 E1</episode-num>
-    <rating system="AU">
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261217173000 +0800" stop="20261217183000 +0800" channel="SkyThoroughbredCentral.au">
-    <title lang="en">The 2026 TAB Everest Special</title>
-    <desc lang="en">Relive all the action from The 2026 TAB Everest.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/77/52/02/47/08/83/62/64/84/5/7752024708836264845?resolution=360x245" />
-    <episode-num system="onscreen">S26 E12</episode-num>
-    <rating system="AU">
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261217183000 +0800" stop="20261217190000 +0800" channel="SkyThoroughbredCentral.au">
-    <title lang="en">Racing Replay - Queanbeyan</title>
-    <desc lang="en">Queanbeyan. Highlights of Thoroughbred racing from Queanbeyan.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/10/55/26/35/19/26/99/44/21/33/10552635192699442133?resolution=360x245" />
-    <episode-num system="onscreen">S26 E1</episode-num>
-    <rating system="AU">
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261217190000 +0800" stop="20261217193000 +0800" channel="SkyThoroughbredCentral.au">
-    <title lang="en">Racing Replay - Rockhampton</title>
-    <desc lang="en">Rockhampton. Highlights of Thoroughbred racing from Rockhampton.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/10/55/26/35/19/26/99/44/21/33/10552635192699442133?resolution=360x245" />
-    <episode-num system="onscreen">S26 E1</episode-num>
-    <rating system="AU">
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261217193000 +0800" stop="20261217200000 +0800" channel="SkyThoroughbredCentral.au">
-    <title lang="en">Thoroughbreds Are Go Encore</title>
-    <desc lang="en">Caroline Searcy presents Thoroughbreds Are Go, promoting ex-racehorses into new lives away from the racetrack and assisting their new owners with expert advice on their ongoing care..</desc>
-    <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/13/70/12/91/31/38/97/68/47/29/13701291313897684729?resolution=360x245" />
-    <episode-num system="onscreen">S26 E3</episode-num>
-    <rating system="AU">
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261217200000 +0800" stop="20261217203000 +0800" channel="SkyThoroughbredCentral.au">
-    <title lang="en">Formline Extra Encore</title>
-    <desc lang="en">Know the contenders from the pretenders as our team of Sky Racing expert form analysts dissect tomorrow's meeting.</desc>
-    <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/16/58/57/92/96/33/25/25/53/77/16585792963325255377?resolution=360x245" />
-    <episode-num system="onscreen">S26 E17</episode-num>
-    <rating system="AU">
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261217203000 +0800" stop="20261217210000 +0800" channel="SkyThoroughbredCentral.au">
-    <title lang="en">Racing Replay - Pinjarra</title>
-    <desc lang="en">Pinjarra. Highlights of Thoroughbred racing from Pinjarra.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/10/55/26/35/19/26/99/44/21/33/10552635192699442133?resolution=360x245" />
-    <episode-num system="onscreen">S26 E1</episode-num>
-    <rating system="AU">
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261217210000 +0800" stop="20261217213000 +0800" channel="SkyThoroughbredCentral.au">
-    <title lang="en">Thoroughbreds Are Go Encore</title>
-    <desc lang="en">Caroline Searcy presents Thoroughbreds Are Go, promoting ex-racehorses into new lives away from the racetrack and assisting their new owners with expert advice on their ongoing care..</desc>
-    <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/13/70/12/91/31/38/97/68/47/29/13701291313897684729?resolution=360x245" />
-    <episode-num system="onscreen">S26 E3</episode-num>
-    <rating system="AU">
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261217213000 +0800" stop="20261217220000 +0800" channel="SkyThoroughbredCentral.au">
-    <title lang="en">Racing Replay - Gosford</title>
-    <desc lang="en">Gosford. Highlights of Thoroughbred racing from Gosford.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/10/55/26/35/19/26/99/44/21/33/10552635192699442133?resolution=360x245" />
-    <episode-num system="onscreen">S26 E1</episode-num>
-    <rating system="AU">
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261217220000 +0800" stop="20261217230000 +0800" channel="SkyThoroughbredCentral.au">
-    <title lang="en">Showcase Replay - Warwick Farm</title>
-    <desc lang="en">Warwick Farm. Highlights of Thoroughbred racing from Warwick Farm.</desc>
-    <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/47/14/98/55/65/44/66/50/77/3/4714985565446650773?resolution=360x245" />
-    <episode-num system="onscreen">S26 E1</episode-num>
-    <rating system="AU">
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261217230000 +0800" stop="20261217233000 +0800" channel="SkyThoroughbredCentral.au">
-    <title lang="en">Formline Extra Encore</title>
-    <desc lang="en">Know the contenders from the pretenders as our team of Sky Racing expert form analysts dissect tomorrow's meeting.</desc>
-    <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/16/58/57/92/96/33/25/25/53/77/16585792963325255377?resolution=360x245" />
-    <episode-num system="onscreen">S26 E17</episode-num>
-    <rating system="AU">
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261217233000 +0800" stop="20261218000000 +0800" channel="SkyThoroughbredCentral.au">
-    <title lang="en">Racing Replay - Rockhampton</title>
-    <desc lang="en">Rockhampton. Highlights of Thoroughbred racing from Rockhampton.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/10/55/26/35/19/26/99/44/21/33/10552635192699442133?resolution=360x245" />
-    <episode-num system="onscreen">S26 E1</episode-num>
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/12/72/08/02/40/55/57/62/44/77/12720802405557624477?resolution=360x245" />
+    <episode-num system="onscreen">S26 E357</episode-num>
     <rating system="AU">
       <value>PG</value>
     </rating>
@@ -2633,284 +2273,281 @@
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261217001500 +0800" stop="20261217004500 +0800" channel="Racingcom.au">
-    <title lang="en">Racing Review - Terang</title>
-    <desc lang="en">Terang. A full recap of racing from Terang - Tuesday, 15 December 2026.</desc>
+  <programme start="20261222233000 +0800" stop="20261223000000 +0800" channel="SkyThoroughbredCentral.au">
+    <title lang="en">Thoroughbreds Are Go Encore</title>
+    <desc lang="en">Caroline Searcy follows up new Equestrian Pathways thoroughbred Francesco Guardi from the Chris Waller Stable. Great thoroughbred action at the Thoroughbred Sport Horse National titles and Tara Madgwick on training a young off tracker.</desc>
+    <category lang="en">Sport</category>
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/13/70/12/91/31/38/97/68/47/29/13701291313897684729?resolution=360x245" />
+    <episode-num system="onscreen">S26 E4</episode-num>
+    <rating system="AU">
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20261223000000 +0800" stop="20261223003000 +0800" channel="SkyThoroughbredCentral.au">
+    <title lang="en">It's Gold Encore</title>
+    <desc lang="en">Beyond the glamour &amp; past the finish line lies the real heart of racing, where every story is worth it's weight in gold. Hosted by Julie Snook. It's Gold looks at the people behind Australia's racing industry - the trainers, owners, jockeys, and characters who gice the sport it's personality..</desc>
+    <category lang="en">Sport</category>
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/10/91/54/35/79/33/08/38/80/10/10915435793308388010?resolution=360x245" />
+    <episode-num system="onscreen">S26 E15</episode-num>
+    <rating system="AU">
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20261223003000 +0800" stop="20261223010000 +0800" channel="SkyThoroughbredCentral.au">
+    <title lang="en">Racing Replay - Orange</title>
+    <desc lang="en">Orange. Highlights of Thoroughbred racing from Orange.</desc>
     <date>2026</date>
     <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/82/17/71/22/00/21/74/67/81/3/8217712200217467813?resolution=360x245" />
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/10/55/26/35/19/26/99/44/21/33/10552635192699442133?resolution=360x245" />
+    <episode-num system="onscreen">S26 E1</episode-num>
     <rating system="AU">
-      <value>NC</value>
+      <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261217004500 +0800" stop="20261217011500 +0800" channel="Racingcom.au">
-    <title lang="en">Racing Review - Mornington</title>
-    <desc lang="en">Mornington. A full recap of racing from Mornington- Friiday, 4 September 2026.</desc>
+  <programme start="20261223010000 +0800" stop="20261223020000 +0800" channel="SkyThoroughbredCentral.au">
+    <title lang="en">Winx: Celebration Day</title>
+    <desc lang="en">On April 13 2019, Winx ran her last race and created history. Join us for a Special Sky Presentation of "Winx: Celebration Day" as Australia and the rest of the World celebrate her final magic moments at Royal Randwick Racecourse.</desc>
+    <category lang="en">Sport</category>
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/10/87/37/24/03/72/93/26/09/53/10873724037293260953?resolution=360x245" />
+    <episode-num system="onscreen">S19 E11</episode-num>
+    <rating system="AU">
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20261223020000 +0800" stop="20261223023000 +0800" channel="SkyThoroughbredCentral.au">
+    <title lang="en">Racing Replay - Mackay</title>
+    <desc lang="en">Mackay. Highlights of Thoroughbred racing from Mackay.</desc>
     <date>2026</date>
     <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/82/17/71/22/00/21/74/67/81/3/8217712200217467813?resolution=360x245" />
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/10/55/26/35/19/26/99/44/21/33/10552635192699442133?resolution=360x245" />
+    <episode-num system="onscreen">S26 E1</episode-num>
     <rating system="AU">
-      <value>NC</value>
+      <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261217011500 +0800" stop="20261217014500 +0800" channel="Racingcom.au">
-    <title lang="en">Racing Review - Terang</title>
-    <desc lang="en">Terang. A full recap of racing from Terang - Tuesday, 15 December 2026.</desc>
+  <programme start="20261223023000 +0800" stop="20261223030000 +0800" channel="SkyThoroughbredCentral.au">
+    <title lang="en">Randwick Trials Encore</title>
+    <desc lang="en">Barrier Trials from Royal Randwick.</desc>
+    <category lang="en">Sport</category>
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/14/85/67/25/16/69/92/16/68/65/14856725166992166865?resolution=360x245" />
+    <episode-num system="onscreen">S26 E1</episode-num>
+    <rating system="AU">
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20261223030000 +0800" stop="20261223033000 +0800" channel="SkyThoroughbredCentral.au">
+    <title lang="en">Racing Replay - Orange</title>
+    <desc lang="en">Orange. Highlights of Thoroughbred racing from Orange.</desc>
     <date>2026</date>
     <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/82/17/71/22/00/21/74/67/81/3/8217712200217467813?resolution=360x245" />
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/10/55/26/35/19/26/99/44/21/33/10552635192699442133?resolution=360x245" />
+    <episode-num system="onscreen">S26 E1</episode-num>
     <rating system="AU">
-      <value>NC</value>
+      <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261217014500 +0800" stop="20261217021500 +0800" channel="Racingcom.au">
-    <title lang="en">Racing Review - Mornington</title>
-    <desc lang="en">Mornington. A full recap of racing from Mornington- Friiday, 4 September 2026.</desc>
+  <programme start="20261223033000 +0800" stop="20261223040000 +0800" channel="SkyThoroughbredCentral.au">
+    <title lang="en">Formline Extra Encore</title>
+    <desc lang="en">Know the contenders from the pretenders as our team of Sky Racing expert form analysts dissect tomorrow's meeting.</desc>
+    <category lang="en">Sport</category>
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/16/58/57/92/96/33/25/25/53/77/16585792963325255377?resolution=360x245" />
+    <episode-num system="onscreen">S26 E356</episode-num>
+    <rating system="AU">
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20261223040000 +0800" stop="20261223050000 +0800" channel="SkyThoroughbredCentral.au">
+    <title lang="en">The 2026 Golden Eagle Special</title>
+    <desc lang="en">Relive all the action from The 2026 Golden Eagle.</desc>
     <date>2026</date>
     <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/82/17/71/22/00/21/74/67/81/3/8217712200217467813?resolution=360x245" />
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/11/62/50/08/23/82/05/63/55/35/11625008238205635535?resolution=360x245" />
+    <episode-num system="onscreen">S26 E13</episode-num>
     <rating system="AU">
-      <value>NC</value>
+      <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261217021500 +0800" stop="20261217024500 +0800" channel="Racingcom.au">
-    <title lang="en">Racing Review - Terang</title>
-    <desc lang="en">Terang. A full recap of racing from Terang - Tuesday, 15 December 2026.</desc>
+  <programme start="20261223050000 +0800" stop="20261223053000 +0800" channel="SkyThoroughbredCentral.au">
+    <title lang="en">Racing To Win</title>
+    <desc lang="en">The Racing To Win Team preview tonight's Hong Kong meeting.</desc>
     <date>2026</date>
     <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/82/17/71/22/00/21/74/67/81/3/8217712200217467813?resolution=360x245" />
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/15/08/52/11/18/80/31/22/15/72/15085211188031221572?resolution=360x245" />
+    <episode-num system="onscreen">S26 E88</episode-num>
     <rating system="AU">
-      <value>NC</value>
+      <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261217024500 +0800" stop="20261217034500 +0800" channel="Racingcom.au">
-    <title lang="en">Calling The Cup</title>
-    <desc lang="en">Racing.com brings together four legendary broadcasters to share their favourite memories of calling Australia's most iconic and famous race, the Melbourne Cup.</desc>
-    <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/37/25/54/63/57/68/83/57/68/8/3725546357688357688?resolution=360x245" />
-    <rating system="AU">
-      <value>NC</value>
-    </rating>
-  </programme>
-  <programme start="20261217034500 +0800" stop="20261217041500 +0800" channel="Racingcom.au">
-    <title lang="en">The Emergencies</title>
-    <desc lang="en">Join Michael Felgate, Troy Corstens and Felix Von Hofe, alongside special guests, blending racing chat, entertaining personal stories and light-hearted competition. The show delivers plenty of laughs, opinions and unexpected moments.</desc>
-    <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/10/51/54/77/72/29/71/25/44/09/10515477722971254409?resolution=360x245" />
-    <rating system="AU">
-      <value>NC</value>
-    </rating>
-  </programme>
-  <programme start="20261217041500 +0800" stop="20261217043000 +0800" channel="Racingcom.au">
-    <title lang="en">Kingmaker</title>
-    <desc lang="en">Gavin Bedggood takes us inside the spring of his mighty stallion, Kingswood, who had a season defining campaign highlighted by victory in the Caulfield Cup.</desc>
-    <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/10/50/42/10/40/03/90/56/37/21/10504210400390563721?resolution=360x245" />
-    <rating system="AU">
-      <value>NC</value>
-    </rating>
-  </programme>
-  <programme start="20261217043000 +0800" stop="20261217050000 +0800" channel="Racingcom.au">
-    <title lang="en">The Verdict October Review</title>
-    <desc lang="en">Michael Felgate, Mick Sharkie and Brent Zerafa relive all the action, drama and standout performances from a huge October of Spring Racing.</desc>
-    <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/17/80/57/43/30/08/4/1780574330084?resolution=360x245" />
-    <rating system="AU">
-      <value>NC</value>
-    </rating>
-  </programme>
-  <programme start="20261217050000 +0800" stop="20261217075000 +0800" channel="Racingcom.au">
-    <title lang="en">LIVE: Giddy Up</title>
-    <desc lang="en">Racing expert Gareth Hall hits the airwaves for SENTrack with a fast-paced show that will set the day's race news agenda plus form analysis with all the winning info.</desc>
+  <programme start="20261223053000 +0800" stop="20261223060000 +0800" channel="SkyThoroughbredCentral.au">
+    <title lang="en">Racing Replay - Mackay</title>
+    <desc lang="en">Mackay. Highlights of Thoroughbred racing from Mackay.</desc>
     <date>2026</date>
     <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/35/56/24/13/23/00/94/29/46/1/3556241323009429461?resolution=360x245" />
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/10/55/26/35/19/26/99/44/21/33/10552635192699442133?resolution=360x245" />
+    <episode-num system="onscreen">S26 E1</episode-num>
     <rating system="AU">
-      <value>NC</value>
+      <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261217075000 +0800" stop="20261217090000 +0800" channel="Racingcom.au">
-    <title lang="en">LIVE: Giddy Up</title>
-    <desc lang="en">Racing expert Gareth Hall hits the airwaves for SENTrack with a fast-paced show that will set the day's race news agenda plus form analysis with all the winning info.</desc>
+  <programme start="20261223060000 +0800" stop="20261223063000 +0800" channel="SkyThoroughbredCentral.au">
+    <title lang="en">Deagon Trials Encore</title>
+    <desc lang="en">Barrier Trials from Deagon.</desc>
+    <category lang="en">Sport</category>
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/14/65/85/97/29/04/77/47/26/57/14658597290477472657?resolution=360x245" />
+    <episode-num system="onscreen">S26 E1</episode-num>
+    <rating system="AU">
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20261223063000 +0800" stop="20261223070000 +0800" channel="SkyThoroughbredCentral.au">
+    <title lang="en">Thoroughbreds Are Go Encore</title>
+    <desc lang="en">Caroline Searcy follows up new Equestrian Pathways thoroughbred Francesco Guardi from the Chris Waller Stable. Great thoroughbred action at the Thoroughbred Sport Horse National titles and Tara Madgwick on training a young off tracker.</desc>
+    <category lang="en">Sport</category>
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/13/70/12/91/31/38/97/68/47/29/13701291313897684729?resolution=360x245" />
+    <episode-num system="onscreen">S26 E4</episode-num>
+    <rating system="AU">
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20261223070000 +0800" stop="20261223073000 +0800" channel="SkyThoroughbredCentral.au">
+    <title lang="en">Racing Replay - Orange</title>
+    <desc lang="en">Orange. Highlights of Thoroughbred racing from Orange.</desc>
     <date>2026</date>
     <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/35/56/24/13/23/00/94/29/46/1/3556241323009429461?resolution=360x245" />
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/10/55/26/35/19/26/99/44/21/33/10552635192699442133?resolution=360x245" />
+    <episode-num system="onscreen">S26 E1</episode-num>
     <rating system="AU">
-      <value>NC</value>
+      <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261217090000 +0800" stop="20261217093000 +0800" channel="Racingcom.au">
-    <title lang="en">Out the Gate</title>
-    <desc lang="en">Racenet's guide to the weekend's racing.</desc>
+  <programme start="20261223073000 +0800" stop="20261223080000 +0800" channel="SkyThoroughbredCentral.au">
+    <title lang="en">Racing Replay - Mackay</title>
+    <desc lang="en">Mackay. Highlights of Thoroughbred racing from Mackay.</desc>
     <date>2026</date>
     <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/14/01/53/39/98/06/95/16/37/61/14015339980695163761?resolution=360x245" />
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/10/55/26/35/19/26/99/44/21/33/10552635192699442133?resolution=360x245" />
+    <episode-num system="onscreen">S26 E1</episode-num>
     <rating system="AU">
-      <value>NC</value>
+      <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261217093000 +0800" stop="20261217100000 +0800" channel="Racingcom.au">
-    <title lang="en">Racing Review - Mornington</title>
-    <desc lang="en">Mornington. A full recap of racing from Mornington- Friiday, 4 September 2026.</desc>
+  <programme start="20261223080000 +0800" stop="20261223083000 +0800" channel="SkyThoroughbredCentral.au">
+    <title lang="en">Randwick Trials Encore</title>
+    <desc lang="en">Barrier Trials from Royal Randwick.</desc>
+    <category lang="en">Sport</category>
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/14/85/67/25/16/69/92/16/68/65/14856725166992166865?resolution=360x245" />
+    <episode-num system="onscreen">S26 E1</episode-num>
+    <rating system="AU">
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20261223083000 +0800" stop="20261223090000 +0800" channel="SkyThoroughbredCentral.au">
+    <title lang="en">Racing Replay - Orange</title>
+    <desc lang="en">Orange. Highlights of Thoroughbred racing from Orange.</desc>
     <date>2026</date>
     <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/82/17/71/22/00/21/74/67/81/3/8217712200217467813?resolution=360x245" />
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/10/55/26/35/19/26/99/44/21/33/10552635192699442133?resolution=360x245" />
+    <episode-num system="onscreen">S26 E1</episode-num>
     <rating system="AU">
-      <value>NC</value>
+      <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261217100000 +0800" stop="20261217110000 +0800" channel="Racingcom.au">
-    <title lang="en">Flashback: James McDonald 131</title>
-    <desc lang="en">After creating Australian racing history, Racing.com looks back on some of J-Mac's best wins in this special Flashback.</desc>
-    <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/11/96/21/70/55/51/83/60/62/52/11962170555183606252?resolution=360x245" />
-    <rating system="AU">
-      <value>NC</value>
-    </rating>
-  </programme>
-  <programme start="20261217110000 +0800" stop="20261217113000 +0800" channel="Racingcom.au">
-    <title lang="en">The Emergencies</title>
-    <desc lang="en">Join Michael Felgate, Troy Corstens and Felix Von Hofe, alongside special guests, blending racing chat, entertaining personal stories and light-hearted competition. The show delivers plenty of laughs, opinions and unexpected moments.</desc>
-    <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/10/51/54/77/72/29/71/25/44/09/10515477722971254409?resolution=360x245" />
-    <rating system="AU">
-      <value>NC</value>
-    </rating>
-  </programme>
-  <programme start="20261217113000 +0800" stop="20261217120000 +0800" channel="Racingcom.au">
-    <title lang="en">The Verdict October Review</title>
-    <desc lang="en">Michael Felgate, Mick Sharkie and Brent Zerafa relive all the action, drama and standout performances from a huge October of Spring Racing.</desc>
-    <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/17/80/57/43/30/08/4/1780574330084?resolution=360x245" />
-    <rating system="AU">
-      <value>NC</value>
-    </rating>
-  </programme>
-  <programme start="20261217120000 +0800" stop="20261217150000 +0800" channel="Racingcom.au">
-    <title lang="en">LIVE: Racing Live - Thursday</title>
-    <desc lang="en">Thursday. LIVE racing from Seymour and Pinjarra.</desc>
+  <programme start="20261223090000 +0800" stop="20261223093000 +0800" channel="SkyThoroughbredCentral.au">
+    <title lang="en">Racing Replay - Mackay</title>
+    <desc lang="en">Mackay. Highlights of Thoroughbred racing from Mackay.</desc>
     <date>2026</date>
     <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/70/02/86/83/86/88/86/15/55/7/7002868386888615557?resolution=360x245" />
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/10/55/26/35/19/26/99/44/21/33/10552635192699442133?resolution=360x245" />
+    <episode-num system="onscreen">S26 E1</episode-num>
     <rating system="AU">
-      <value>NC</value>
+      <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261217150000 +0800" stop="20261217181500 +0800" channel="Racingcom.au">
-    <title lang="en">LIVE: Racing Live - Thursday</title>
-    <desc lang="en">Thursday. LIVE racing from Seymour and Pinjarra.</desc>
+  <programme start="20261223093000 +0800" stop="20261223100000 +0800" channel="SkyThoroughbredCentral.au">
+    <title lang="en">Racing To Win</title>
+    <desc lang="en">The Racing To Win Team preview tonight's Hong Kong meeting.</desc>
     <date>2026</date>
     <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/70/02/86/83/86/88/86/15/55/7/7002868386888615557?resolution=360x245" />
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/15/08/52/11/18/80/31/22/15/72/15085211188031221572?resolution=360x245" />
+    <episode-num system="onscreen">S26 E88</episode-num>
     <rating system="AU">
-      <value>NC</value>
+      <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261217181500 +0800" stop="20261217184500 +0800" channel="Racingcom.au">
-    <title lang="en">Foxcatcher: On the Hunt</title>
-    <desc lang="en">Jules Vallance and Nic Ashman provide their cutting-edge insight and preview a big weekend of racing.</desc>
+  <programme start="20261223100000 +0800" stop="20261223110000 +0800" channel="SkyThoroughbredCentral.au">
+    <title lang="en">LIVE: Thoroughbred Preview Live</title>
+    <desc lang="en">The most comprehensive form guide for today's racing, stay up to date with expert tips, exclusive ratings, strike rates and 'black book' specials.</desc>
     <date>2026</date>
     <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/12/74/63/98/93/23/59/33/88/61/12746398932359338861?resolution=360x245" />
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/12/01/23/62/77/11/86/59/33/53/12012362771186593353?resolution=360x245" />
+    <episode-num system="onscreen">S26 E357</episode-num>
     <rating system="AU">
-      <value>NC</value>
+      <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261217184500 +0800" stop="20261217191500 +0800" channel="Racingcom.au">
-    <title lang="en">Racing Review - Seymour</title>
-    <desc lang="en">Seymour. A full recap of racing from Seymour - Thursday, 10 September 2026.</desc>
+  <programme start="20261223110000 +0800" stop="20261223153000 +0800" channel="SkyThoroughbredCentral.au">
+    <title lang="en">LIVE: Sky Thoroughbred Central Race Day</title>
+    <desc lang="en">Thoroughbreds from Canterbury, Ipswich.</desc>
     <date>2026</date>
     <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/82/17/71/22/00/21/74/67/81/3/8217712200217467813?resolution=360x245" />
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/16/32/32/17/78/87/96/40/25/49/16323217788796402549?resolution=360x245" />
+    <episode-num system="onscreen">S26 E357</episode-num>
     <rating system="AU">
-      <value>NC</value>
+      <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261217191500 +0800" stop="20261217193000 +0800" channel="Racingcom.au">
-    <title lang="en">Kingmaker</title>
-    <desc lang="en">Gavin Bedggood takes us inside the spring of his mighty stallion, Kingswood, who had a season defining campaign highlighted by victory in the Caulfield Cup.</desc>
-    <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/10/50/42/10/40/03/90/56/37/21/10504210400390563721?resolution=360x245" />
-    <rating system="AU">
-      <value>NC</value>
-    </rating>
-  </programme>
-  <programme start="20261217193000 +0800" stop="20261217200000 +0800" channel="Racingcom.au">
-    <title lang="en">The Verdict October Review</title>
-    <desc lang="en">Michael Felgate, Mick Sharkie and Brent Zerafa relive all the action, drama and standout performances from a huge October of Spring Racing.</desc>
-    <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/17/80/57/43/30/08/4/1780574330084?resolution=360x245" />
-    <rating system="AU">
-      <value>NC</value>
-    </rating>
-  </programme>
-  <programme start="20261217200000 +0800" stop="20261217210000 +0800" channel="Racingcom.au">
-    <title lang="en">Flashback: James McDonald 131</title>
-    <desc lang="en">After creating Australian racing history, Racing.com looks back on some of J-Mac's best wins in this special Flashback.</desc>
-    <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/11/96/21/70/55/51/83/60/62/52/11962170555183606252?resolution=360x245" />
-    <rating system="AU">
-      <value>NC</value>
-    </rating>
-  </programme>
-  <programme start="20261217210000 +0800" stop="20261217213000 +0800" channel="Racingcom.au">
-    <title lang="en">Racing Review - Seymour</title>
-    <desc lang="en">Seymour. A full recap of racing from Seymour - Thursday, 10 September 2026.</desc>
+  <programme start="20261223153000 +0800" stop="20261223160000 +0800" channel="SkyThoroughbredCentral.au">
+    <title lang="en">LIVE: Formline Extra Live</title>
+    <desc lang="en">Know the contenders from the pretenders as our team of Sky Racing expert form analysts dissect tomorrow's meeting.</desc>
     <date>2026</date>
     <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/82/17/71/22/00/21/74/67/81/3/8217712200217467813?resolution=360x245" />
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/74/07/45/72/00/31/05/97/36/1/7407457200310597361?resolution=360x245" />
+    <episode-num system="onscreen">S26 E357</episode-num>
     <rating system="AU">
-      <value>NC</value>
+      <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261217213000 +0800" stop="20261217220000 +0800" channel="Racingcom.au">
-    <title lang="en">Racing Review - Mornington</title>
-    <desc lang="en">Mornington. A full recap of racing from Mornington- Friiday, 4 September 2026.</desc>
+  <programme start="20261223160000 +0800" stop="20261223180000 +0800" channel="SkyThoroughbredCentral.au">
+    <title lang="en">LIVE: Sky Thoroughbred Central Race Day - Sky Thoroughbred Central Race Night</title>
+    <desc lang="en">Sky Thoroughbred Central Race Night. Thoroughbreds from Ascot.</desc>
     <date>2026</date>
     <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/82/17/71/22/00/21/74/67/81/3/8217712200217467813?resolution=360x245" />
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/16/32/32/17/78/87/96/40/25/49/16323217788796402549?resolution=360x245" />
+    <episode-num system="onscreen">S26 E357</episode-num>
     <rating system="AU">
-      <value>NC</value>
+      <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261217220000 +0800" stop="20261217223000 +0800" channel="Racingcom.au">
-    <title lang="en">Racing Review - Seymour</title>
-    <desc lang="en">Seymour. A full recap of racing from Seymour - Thursday, 10 September 2026.</desc>
+  <programme start="20261223180000 +0800" stop="20261223183000 +0800" channel="SkyThoroughbredCentral.au">
+    <title lang="en">Racing To Win</title>
+    <desc lang="en">The Racing To Win Team preview tonight's Hong Kong meeting.</desc>
     <date>2026</date>
     <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/82/17/71/22/00/21/74/67/81/3/8217712200217467813?resolution=360x245" />
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/15/08/52/11/18/80/31/22/15/72/15085211188031221572?resolution=360x245" />
+    <episode-num system="onscreen">S26 E88</episode-num>
     <rating system="AU">
-      <value>NC</value>
+      <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261217223000 +0800" stop="20261217230000 +0800" channel="Racingcom.au">
-    <title lang="en">Racing Review - Mornington</title>
-    <desc lang="en">Mornington. A full recap of racing from Mornington- Friiday, 4 September 2026.</desc>
+  <programme start="20261223183000 +0800" stop="20261223230000 +0800" channel="SkyThoroughbredCentral.au">
+    <title lang="en">LIVE: STC International Race Night</title>
+    <desc lang="en">Thoroughbreds from Happy Valley.</desc>
     <date>2026</date>
     <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/82/17/71/22/00/21/74/67/81/3/8217712200217467813?resolution=360x245" />
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/16/87/38/87/54/71/65/30/15/87/16873887547165301587?resolution=360x245" />
+    <episode-num system="onscreen">S26 E357</episode-num>
     <rating system="AU">
-      <value>NC</value>
+      <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261217230000 +0800" stop="20261217233000 +0800" channel="Racingcom.au">
-    <title lang="en">Racing Review - Seymour</title>
-    <desc lang="en">Seymour. A full recap of racing from Seymour - Thursday, 10 September 2026.</desc>
-    <date>2026</date>
+  <programme start="20261223230000 +0800" stop="20261223233000 +0800" channel="SkyThoroughbredCentral.au">
+    <title lang="en">Formline Extra Encore</title>
+    <desc lang="en">Know the contenders from the pretenders as our team of Sky Racing expert form analysts dissect tomorrow's meeting.</desc>
     <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/82/17/71/22/00/21/74/67/81/3/8217712200217467813?resolution=360x245" />
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/16/58/57/92/96/33/25/25/53/77/16585792963325255377?resolution=360x245" />
+    <episode-num system="onscreen">S26 E357</episode-num>
     <rating system="AU">
-      <value>NC</value>
-    </rating>
-  </programme>
-  <programme start="20261217233000 +0800" stop="20261218000000 +0800" channel="Racingcom.au">
-    <title lang="en">Racing Review - Mornington</title>
-    <desc lang="en">Mornington. A full recap of racing from Mornington- Friiday, 4 September 2026.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/82/17/71/22/00/21/74/67/81/3/8217712200217467813?resolution=360x245" />
-    <rating system="AU">
-      <value>NC</value>
+      <value>PG</value>
     </rating>
   </programme>
   <programme start="20261218000000 +0800" stop="20261218003000 +0800" channel="Racingcom.au">
@@ -3305,6 +2942,16 @@
     </rating>
   </programme>
   <programme start="20261219080000 +0800" stop="20261219083000 +0800" channel="Racingcom.au">
+    <title lang="en">The Analyser - The Analyser</title>
+    <desc lang="en">The Analyser. Our form analysts preview Saturday's racing, going through every race on the card, with speed maps and replays to find you a winner.</desc>
+    <date>2026</date>
+    <category lang="en">Sport</category>
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/12/80/63/49/81/68/15/94/66/98/12806349816815946698?resolution=360x245" />
+    <rating system="AU">
+      <value>NC</value>
+    </rating>
+  </programme>
+  <programme start="20261219083000 +0800" stop="20261219090000 +0800" channel="Racingcom.au">
     <title lang="en">LIVE: Before The First</title>
     <desc lang="en">Join Racing.com's form experts as they preview the day's racing, analyse key chances and provide the latest information before the first race gets underway.</desc>
     <date>2026</date>
@@ -3314,9 +2961,9 @@
       <value>NC</value>
     </rating>
   </programme>
-  <programme start="20261219083000 +0800" stop="20261219150000 +0800" channel="Racingcom.au">
+  <programme start="20261219090000 +0800" stop="20261219150000 +0800" channel="Racingcom.au">
     <title lang="en">LIVE: Racing Live - Saturday</title>
-    <desc lang="en">Saturday. LIVE racing from Sandown, Colac, Murray Bridge, Ascot and Trentham NZ.</desc>
+    <desc lang="en">Saturday. LIVE racing from Sandown, Colac, Murray Bridge, Ascot, Narrogin and Trentham NZ.</desc>
     <date>2026</date>
     <category lang="en">Sport</category>
     <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/70/02/86/83/86/88/86/15/55/7/7002868386888615557?resolution=360x245" />
@@ -3326,7 +2973,7 @@
   </programme>
   <programme start="20261219150000 +0800" stop="20261219174500 +0800" channel="Racingcom.au">
     <title lang="en">LIVE: Racing Live - Saturday</title>
-    <desc lang="en">Saturday. LIVE racing from Sandown, Colac, Murray Bridge, Ascot and Trentham NZ.</desc>
+    <desc lang="en">Saturday. LIVE racing from Sandown, Colac, Murray Bridge, Ascot, Narrogin and Trentham NZ.</desc>
     <date>2026</date>
     <category lang="en">Sport</category>
     <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/70/02/86/83/86/88/86/15/55/7/7002868386888615557?resolution=360x245" />
@@ -3619,11 +3266,10 @@
     </rating>
   </programme>
   <programme start="20261220191500 +0800" stop="20261220194500 +0800" channel="Racingcom.au">
-    <title lang="en">Racing Review - Sale</title>
-    <desc lang="en">Sale. A full recap of racing from Sale - Sunday, 20 December 2026.</desc>
-    <date>2026</date>
+    <title lang="en">Racing Review - Moe</title>
+    <desc lang="en">Moe. A full recap of racing from Moe - Sunday, 20 December 2026.</desc>
     <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/82/17/71/22/00/21/74/67/81/3/8217712200217467813?resolution=360x245" />
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/54/25/68/94/56/03/85/74/70/8/5425689456038574708?resolution=360x245" />
     <rating system="AU">
       <value>NC</value>
     </rating>
@@ -3660,11 +3306,10 @@
     </rating>
   </programme>
   <programme start="20261220221500 +0800" stop="20261220230000 +0800" channel="Racingcom.au">
-    <title lang="en">Racing Review - Sale</title>
-    <desc lang="en">Sale. A full recap of racing from Sale - Sunday, 20 December 2026.</desc>
-    <date>2026</date>
+    <title lang="en">Racing Review - Moe</title>
+    <desc lang="en">Moe. A full recap of racing from Moe - Sunday, 20 December 2026.</desc>
     <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/82/17/71/22/00/21/74/67/81/3/8217712200217467813?resolution=360x245" />
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/54/25/68/94/56/03/85/74/70/8/5425689456038574708?resolution=360x245" />
     <rating system="AU">
       <value>NC</value>
     </rating>
@@ -3690,11 +3335,10 @@
     </rating>
   </programme>
   <programme start="20261221001500 +0800" stop="20261221004500 +0800" channel="Racingcom.au">
-    <title lang="en">Racing Review - Sale</title>
-    <desc lang="en">Sale. A full recap of racing from Sale - Sunday, 20 December 2026.</desc>
-    <date>2026</date>
+    <title lang="en">Racing Review - Moe</title>
+    <desc lang="en">Moe. A full recap of racing from Moe - Sunday, 20 December 2026.</desc>
     <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/82/17/71/22/00/21/74/67/81/3/8217712200217467813?resolution=360x245" />
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/54/25/68/94/56/03/85/74/70/8/5425689456038574708?resolution=360x245" />
     <rating system="AU">
       <value>NC</value>
     </rating>
@@ -3730,11 +3374,10 @@
     </rating>
   </programme>
   <programme start="20261221030000 +0800" stop="20261221033000 +0800" channel="Racingcom.au">
-    <title lang="en">Racing Review - Sale</title>
-    <desc lang="en">Sale. A full recap of racing from Sale - Sunday, 20 December 2026.</desc>
-    <date>2026</date>
+    <title lang="en">Racing Review - Moe</title>
+    <desc lang="en">Moe. A full recap of racing from Moe - Sunday, 20 December 2026.</desc>
     <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/82/17/71/22/00/21/74/67/81/3/8217712200217467813?resolution=360x245" />
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/54/25/68/94/56/03/85/74/70/8/5425689456038574708?resolution=360x245" />
     <rating system="AU">
       <value>NC</value>
     </rating>
@@ -3973,11 +3616,10 @@
     </rating>
   </programme>
   <programme start="20261221214500 +0800" stop="20261221221500 +0800" channel="Racingcom.au">
-    <title lang="en">Racing Review - Sale</title>
-    <desc lang="en">Sale. A full recap of racing from Sale - Sunday, 20 December 2026.</desc>
-    <date>2026</date>
+    <title lang="en">Racing Review - Moe</title>
+    <desc lang="en">Moe. A full recap of racing from Moe - Sunday, 20 December 2026.</desc>
     <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/82/17/71/22/00/21/74/67/81/3/8217712200217467813?resolution=360x245" />
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/54/25/68/94/56/03/85/74/70/8/5425689456038574708?resolution=360x245" />
     <rating system="AU">
       <value>NC</value>
     </rating>
@@ -4003,11 +3645,10 @@
     </rating>
   </programme>
   <programme start="20261221233000 +0800" stop="20261222000000 +0800" channel="Racingcom.au">
-    <title lang="en">Racing Review - Sale</title>
-    <desc lang="en">Sale. A full recap of racing from Sale - Sunday, 20 December 2026.</desc>
-    <date>2026</date>
+    <title lang="en">Racing Review - Moe</title>
+    <desc lang="en">Moe. A full recap of racing from Moe - Sunday, 20 December 2026.</desc>
     <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/82/17/71/22/00/21/74/67/81/3/8217712200217467813?resolution=360x245" />
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/54/25/68/94/56/03/85/74/70/8/5425689456038574708?resolution=360x245" />
     <rating system="AU">
       <value>NC</value>
     </rating>
@@ -4033,11 +3674,10 @@
     </rating>
   </programme>
   <programme start="20261222011500 +0800" stop="20261222014500 +0800" channel="Racingcom.au">
-    <title lang="en">Racing Review - Sale</title>
-    <desc lang="en">Sale. A full recap of racing from Sale - Sunday, 20 December 2026.</desc>
-    <date>2026</date>
+    <title lang="en">Racing Review - Moe</title>
+    <desc lang="en">Moe. A full recap of racing from Moe - Sunday, 20 December 2026.</desc>
     <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/82/17/71/22/00/21/74/67/81/3/8217712200217467813?resolution=360x245" />
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/54/25/68/94/56/03/85/74/70/8/5425689456038574708?resolution=360x245" />
     <rating system="AU">
       <value>NC</value>
     </rating>
@@ -4177,8 +3817,9 @@
   <programme start="20261222151500 +0800" stop="20261222154500 +0800" channel="Racingcom.au">
     <title lang="en">Racing Review - Wangaratta</title>
     <desc lang="en">Wangaratta. A full recap of racing from Wangaratta - Tuesday, 22 December 2026.</desc>
+    <date>2026</date>
     <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/17/04/25/99/33/40/71/85/10/22/17042599334071851022?resolution=360x245" />
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/82/17/71/22/00/21/74/67/81/3/8217712200217467813?resolution=360x245" />
     <rating system="AU">
       <value>NC</value>
     </rating>
@@ -4213,8 +3854,9 @@
   <programme start="20261222173000 +0800" stop="20261222180000 +0800" channel="Racingcom.au">
     <title lang="en">Racing Review - Wangaratta</title>
     <desc lang="en">Wangaratta. A full recap of racing from Wangaratta - Tuesday, 22 December 2026.</desc>
+    <date>2026</date>
     <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/17/04/25/99/33/40/71/85/10/22/17042599334071851022?resolution=360x245" />
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/82/17/71/22/00/21/74/67/81/3/8217712200217467813?resolution=360x245" />
     <rating system="AU">
       <value>NC</value>
     </rating>
@@ -4262,15 +3904,6 @@
   <programme start="20261222210000 +0800" stop="20261222213000 +0800" channel="Racingcom.au">
     <title lang="en">Racing Review - Wangaratta</title>
     <desc lang="en">Wangaratta. A full recap of racing from Wangaratta - Tuesday, 22 December 2026.</desc>
-    <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/17/04/25/99/33/40/71/85/10/22/17042599334071851022?resolution=360x245" />
-    <rating system="AU">
-      <value>NC</value>
-    </rating>
-  </programme>
-  <programme start="20261222213000 +0800" stop="20261222220000 +0800" channel="Racingcom.au">
-    <title lang="en">Racing Review - Sale</title>
-    <desc lang="en">Sale. A full recap of racing from Sale - Sunday, 20 December 2026.</desc>
     <date>2026</date>
     <category lang="en">Sport</category>
     <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/82/17/71/22/00/21/74/67/81/3/8217712200217467813?resolution=360x245" />
@@ -4278,11 +3911,21 @@
       <value>NC</value>
     </rating>
   </programme>
+  <programme start="20261222213000 +0800" stop="20261222220000 +0800" channel="Racingcom.au">
+    <title lang="en">Racing Review - Moe</title>
+    <desc lang="en">Moe. A full recap of racing from Moe - Sunday, 20 December 2026.</desc>
+    <category lang="en">Sport</category>
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/54/25/68/94/56/03/85/74/70/8/5425689456038574708?resolution=360x245" />
+    <rating system="AU">
+      <value>NC</value>
+    </rating>
+  </programme>
   <programme start="20261222220000 +0800" stop="20261222223000 +0800" channel="Racingcom.au">
     <title lang="en">Racing Review - Wangaratta</title>
     <desc lang="en">Wangaratta. A full recap of racing from Wangaratta - Tuesday, 22 December 2026.</desc>
+    <date>2026</date>
     <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/17/04/25/99/33/40/71/85/10/22/17042599334071851022?resolution=360x245" />
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/82/17/71/22/00/21/74/67/81/3/8217712200217467813?resolution=360x245" />
     <rating system="AU">
       <value>NC</value>
     </rating>
@@ -4300,8 +3943,228 @@
   <programme start="20261222231500 +0800" stop="20261222234500 +0800" channel="Racingcom.au">
     <title lang="en">Racing Review - Wangaratta</title>
     <desc lang="en">Wangaratta. A full recap of racing from Wangaratta - Tuesday, 22 December 2026.</desc>
+    <date>2026</date>
     <category lang="en">Sport</category>
-    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/17/04/25/99/33/40/71/85/10/22/17042599334071851022?resolution=360x245" />
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/82/17/71/22/00/21/74/67/81/3/8217712200217467813?resolution=360x245" />
+    <rating system="AU">
+      <value>NC</value>
+    </rating>
+  </programme>
+  <programme start="20261222234500 +0800" stop="20261223001500 +0800" channel="Racingcom.au">
+    <title lang="en">Racing Review - Moe</title>
+    <desc lang="en">Moe. A full recap of racing from Moe - Sunday, 20 December 2026.</desc>
+    <category lang="en">Sport</category>
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/54/25/68/94/56/03/85/74/70/8/5425689456038574708?resolution=360x245" />
+    <rating system="AU">
+      <value>NC</value>
+    </rating>
+  </programme>
+  <programme start="20261223001500 +0800" stop="20261223004500 +0800" channel="Racingcom.au">
+    <title lang="en">Racing Review - Wangaratta</title>
+    <desc lang="en">Wangaratta. A full recap of racing from Wangaratta - Tuesday, 22 December 2026.</desc>
+    <date>2026</date>
+    <category lang="en">Sport</category>
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/82/17/71/22/00/21/74/67/81/3/8217712200217467813?resolution=360x245" />
+    <rating system="AU">
+      <value>NC</value>
+    </rating>
+  </programme>
+  <programme start="20261223004500 +0800" stop="20261223013000 +0800" channel="Racingcom.au">
+    <title lang="en">Racing Review - Sandown</title>
+    <desc lang="en">Sandown. A full recap of racing from Sandown - Saturday,19 December 2026.</desc>
+    <date>2026</date>
+    <category lang="en">Sport</category>
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/82/17/71/22/00/21/74/67/81/3/8217712200217467813?resolution=360x245" />
+    <rating system="AU">
+      <value>NC</value>
+    </rating>
+  </programme>
+  <programme start="20261223013000 +0800" stop="20261223020000 +0800" channel="Racingcom.au">
+    <title lang="en">Racing Review - Wangaratta</title>
+    <desc lang="en">Wangaratta. A full recap of racing from Wangaratta - Tuesday, 22 December 2026.</desc>
+    <date>2026</date>
+    <category lang="en">Sport</category>
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/82/17/71/22/00/21/74/67/81/3/8217712200217467813?resolution=360x245" />
+    <rating system="AU">
+      <value>NC</value>
+    </rating>
+  </programme>
+  <programme start="20261223020000 +0800" stop="20261223030000 +0800" channel="Racingcom.au">
+    <title lang="en">Glen Boss: In His Own Words</title>
+    <desc lang="en">From Champion to Legend, Glen Boss reflects on his dream Melbourne Cup association with fellow Hall of Fame inductee Makybe Diva.</desc>
+    <date>2026</date>
+    <category lang="en">Documentary</category>
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/10/14/58/19/63/40/84/78/36/67/10145819634084783667?resolution=360x245" />
+    <rating system="AU">
+      <value>NC</value>
+    </rating>
+  </programme>
+  <programme start="20261223030000 +0800" stop="20261223033000 +0800" channel="Racingcom.au">
+    <title lang="en">Racing To Win</title>
+    <desc lang="en">Trackwork analysis and form discussion from leading trainers and jockeys throughout Hong Kong with expert race selections for today's race card.</desc>
+    <date>2026</date>
+    <category lang="en">Sport</category>
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/15/08/52/11/18/80/31/22/15/72/15085211188031221572?resolution=360x245" />
+    <rating system="AU">
+      <value>NC</value>
+    </rating>
+  </programme>
+  <programme start="20261223033000 +0800" stop="20261223040000 +0800" channel="Racingcom.au">
+    <title lang="en">The Verdict International Review</title>
+    <desc lang="en">We relive all the action, drama and standout performances from a huge International carnival.</desc>
+    <category lang="en">Sport</category>
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/17/80/57/43/30/08/4/1780574330084?resolution=360x245" />
+    <rating system="AU">
+      <value>NC</value>
+    </rating>
+  </programme>
+  <programme start="20261223040000 +0800" stop="20261223043000 +0800" channel="Racingcom.au">
+    <title lang="en">The Verdict November Review</title>
+    <desc lang="en">Michael Felgate, Mick Sharkie and Brent Zerafa relive all the action, drama and standout performances from a huge November of Spring Racing.</desc>
+    <category lang="en">Sport</category>
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/17/80/57/43/30/08/4/1780574330084?resolution=360x245" />
+    <rating system="AU">
+      <value>NC</value>
+    </rating>
+  </programme>
+  <programme start="20261223043000 +0800" stop="20261223050000 +0800" channel="Racingcom.au">
+    <title lang="en">The Emergencies</title>
+    <desc lang="en">Join Michael Felgate, Troy Corstens and Felix Von Hofe, alongside special guests, blending racing chat, entertaining personal stories and light-hearted competition. The show delivers plenty of laughs, opinions and unexpected moments.</desc>
+    <category lang="en">Sport</category>
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/10/51/54/77/72/29/71/25/44/09/10515477722971254409?resolution=360x245" />
+    <rating system="AU">
+      <value>NC</value>
+    </rating>
+  </programme>
+  <programme start="20261223050000 +0800" stop="20261223075000 +0800" channel="Racingcom.au">
+    <title lang="en">LIVE: Giddy Up</title>
+    <desc lang="en">Racing expert Gareth Hall hits the airwaves for SENTrack with a fast-paced show that will set the day's race news agenda plus form analysis with all the winning info.</desc>
+    <date>2026</date>
+    <category lang="en">Sport</category>
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/35/56/24/13/23/00/94/29/46/1/3556241323009429461?resolution=360x245" />
+    <rating system="AU">
+      <value>NC</value>
+    </rating>
+  </programme>
+  <programme start="20261223075000 +0800" stop="20261223090000 +0800" channel="Racingcom.au">
+    <title lang="en">LIVE: Giddy Up</title>
+    <desc lang="en">Racing expert Gareth Hall hits the airwaves for SENTrack with a fast-paced show that will set the day's race news agenda plus form analysis with all the winning info.</desc>
+    <date>2026</date>
+    <category lang="en">Sport</category>
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/35/56/24/13/23/00/94/29/46/1/3556241323009429461?resolution=360x245" />
+    <rating system="AU">
+      <value>NC</value>
+    </rating>
+  </programme>
+  <programme start="20261223090000 +0800" stop="20261223091500 +0800" channel="Racingcom.au">
+    <title lang="en">Kingmaker</title>
+    <desc lang="en">Gavin Bedggood takes us inside the spring of his mighty stallion, Kingswood, who had a season defining campaign highlighted by victory in the Caulfield Cup.</desc>
+    <category lang="en">Sport</category>
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/10/50/42/10/40/03/90/56/37/21/10504210400390563721?resolution=360x245" />
+    <rating system="AU">
+      <value>NC</value>
+    </rating>
+  </programme>
+  <programme start="20261223091500 +0800" stop="20261223094500 +0800" channel="Racingcom.au">
+    <title lang="en">Racing Review - Wangaratta</title>
+    <desc lang="en">Wangaratta. A full recap of racing from Wangaratta - Tuesday, 22 December 2026.</desc>
+    <date>2026</date>
+    <category lang="en">Sport</category>
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/82/17/71/22/00/21/74/67/81/3/8217712200217467813?resolution=360x245" />
+    <rating system="AU">
+      <value>NC</value>
+    </rating>
+  </programme>
+  <programme start="20261223094500 +0800" stop="20261223101500 +0800" channel="Racingcom.au">
+    <title lang="en">The Verdict November Review</title>
+    <desc lang="en">Michael Felgate, Mick Sharkie and Brent Zerafa relive all the action, drama and standout performances from a huge November of Spring Racing.</desc>
+    <category lang="en">Sport</category>
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/17/80/57/43/30/08/4/1780574330084?resolution=360x245" />
+    <rating system="AU">
+      <value>NC</value>
+    </rating>
+  </programme>
+  <programme start="20261223101500 +0800" stop="20261223111500 +0800" channel="Racingcom.au">
+    <title lang="en">Cup Dreaming - Grahame Begg</title>
+    <desc lang="en">Grahame Begg. Go behind the scenes with Grahame Begg as we follow Zakouma's journey through his spring preparation and culminating in the 2026 Melbourne Cup.</desc>
+    <category lang="en">Sport</category>
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/15/01/90/64/49/09/27/48/48/21/15019064490927484821?resolution=360x245" />
+    <rating system="AU">
+      <value>NC</value>
+    </rating>
+  </programme>
+  <programme start="20261223111500 +0800" stop="20261223114500 +0800" channel="Racingcom.au">
+    <title lang="en">SADS</title>
+    <desc lang="en">After close to half a century training horses, John Sadler has called time on his career. His son, Ed, sits down with him to reflect, reminisce and find out whats next.</desc>
+    <category lang="en">Sport</category>
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/72/35/98/45/89/31/98/11/22/9/7235984589319811229?resolution=360x245" />
+    <rating system="AU">
+      <value>NC</value>
+    </rating>
+  </programme>
+  <programme start="20261223114500 +0800" stop="20261223120000 +0800" channel="Racingcom.au">
+    <title lang="en">Kingmaker</title>
+    <desc lang="en">Gavin Bedggood takes us inside the spring of his mighty stallion, Kingswood, who had a season defining campaign highlighted by victory in the Caulfield Cup.</desc>
+    <category lang="en">Sport</category>
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/10/50/42/10/40/03/90/56/37/21/10504210400390563721?resolution=360x245" />
+    <rating system="AU">
+      <value>NC</value>
+    </rating>
+  </programme>
+  <programme start="20261223120000 +0800" stop="20261223150000 +0800" channel="Racingcom.au">
+    <title lang="en">LIVE: Racing Live - Wednesday</title>
+    <desc lang="en">Wednesday. LIVE racing from Sandown, Strathalbyn and Ascot.</desc>
+    <date>2026</date>
+    <category lang="en">Sport</category>
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/70/02/86/83/86/88/86/15/55/7/7002868386888615557?resolution=360x245" />
+    <rating system="AU">
+      <value>NC</value>
+    </rating>
+  </programme>
+  <programme start="20261223150000 +0800" stop="20261223174500 +0800" channel="Racingcom.au">
+    <title lang="en">LIVE: Racing Live - Wednesday</title>
+    <desc lang="en">Wednesday. LIVE racing from Sandown, Strathalbyn and Ascot.</desc>
+    <date>2026</date>
+    <category lang="en">Sport</category>
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/70/02/86/83/86/88/86/15/55/7/7002868386888615557?resolution=360x245" />
+    <rating system="AU">
+      <value>NC</value>
+    </rating>
+  </programme>
+  <programme start="20261223174500 +0800" stop="20261223181500 +0800" channel="Racingcom.au">
+    <title lang="en">Racing To Win</title>
+    <desc lang="en">Trackwork analysis and form discussion from leading trainers and jockeys throughout Hong Kong with expert race selections for today's race card.</desc>
+    <date>2026</date>
+    <category lang="en">Sport</category>
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/15/08/52/11/18/80/31/22/15/72/15085211188031221572?resolution=360x245" />
+    <rating system="AU">
+      <value>NC</value>
+    </rating>
+  </programme>
+  <programme start="20261223181500 +0800" stop="20261223183000 +0800" channel="Racingcom.au">
+    <title lang="en">Front Runner</title>
+    <desc lang="en">Join Arlen Kaesler and Lincoln Moore as they preview Boxing Day racing in South Australia.</desc>
+    <category lang="en">Sport</category>
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/72/35/98/45/89/31/98/11/22/9/7235984589319811229?resolution=360x245" />
+    <rating system="AU">
+      <value>NC</value>
+    </rating>
+  </programme>
+  <programme start="20261223183000 +0800" stop="20261223231500 +0800" channel="Racingcom.au">
+    <title lang="en">LIVE: Racenight Live: Hong Kong</title>
+    <desc lang="en">LIVE night racing from Happy Valley Hong Kong.</desc>
+    <date>2026</date>
+    <category lang="en">Sport</category>
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/39/05/97/52/07/64/63/51/04/1/3905975207646351041?resolution=360x245" />
+    <rating system="AU">
+      <value>NC</value>
+    </rating>
+  </programme>
+  <programme start="20261223231500 +0800" stop="20261223233000 +0800" channel="Racingcom.au">
+    <title lang="en">Champions: Typhoon Tracy</title>
+    <desc lang="en">Typhoon Tracy - 6 time Group 1 winner and 2009/10 Australian Horse of the Year.</desc>
+    <category lang="en">Sport</category>
+    <icon src="https://s3-ap-southeast-2.amazonaws.com/nine-tvmg-images-prod/73/91/41/33/78/35/37/45/82/9/7391413378353745829?resolution=360x245" />
     <rating system="AU">
       <value>NC</value>
     </rating>
@@ -4312,151 +4175,6 @@
     <url>http://www.mydishtv.in</url>
     <display-name lang="en">WION</display-name>
   </channel>
-  <programme channel="WION.in" start="20261217220000 +0530" stop="20261217223000 +0530">
-    <title lang="en">Wion Pulse</title>
-    <desc lang="en">The host shares a detailed analysis of the latest news stories from various spheres including political and socio-economic issues from across the globe.</desc>
-    <category lang="en">Variety</category>
-    <icon src="https://dtli.tmsimg.com/assets/p23844063_b_h9_aa.jpg?lock=880x660" />
-  </programme>
-  <programme channel="WION.in" start="20261217223000 +0530" stop="20261217230000 +0530">
-    <title lang="en">Wion Fineprint</title>
-    <desc lang="en">The host, a professional journalist, presents an in-depth analysis of international news and developments regarding social and economic issues.</desc>
-    <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p18373716_b_h9_aa.jpg?lock=880x660" />
-  </programme>
-  <programme channel="WION.in" start="20261217230000 +0530" stop="20261217233000 +0530">
-    <title lang="en">Top Stories</title>
-    <desc lang="en">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
-    <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p18373675_b_h9_aa.jpg?lock=880x660" />
-  </programme>
-  <programme channel="WION.in" start="20261217233000 +0530" stop="20261218000000 +0530">
-    <title lang="en">Wion Pulse</title>
-    <desc lang="en">The host shares a detailed analysis of the latest news stories from various spheres including political and socio-economic issues from across the globe.</desc>
-    <category lang="en">Variety</category>
-    <icon src="https://dtli.tmsimg.com/assets/p23844063_b_h9_aa.jpg?lock=880x660" />
-  </programme>
-  <programme channel="WION.in" start="20261218000000 +0530" stop="20261218003000 +0530">
-    <title lang="en">Gravitas</title>
-    <desc lang="en">The host provides a concise overview and in-depth analysis of social, political and economic news stories from around the world.</desc>
-    <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p18373232_b_h9_ab.jpg?lock=880x660" />
-  </programme>
-  <programme channel="WION.in" start="20261218003000 +0530" stop="20261218010000 +0530">
-    <title lang="en">Gravitas</title>
-    <desc lang="en">The host provides a concise overview and in-depth analysis of social, political and economic news stories from around the world.</desc>
-    <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p18373232_b_h9_ab.jpg?lock=880x660" />
-  </programme>
-  <programme channel="WION.in" start="20261218010000 +0530" stop="20261218013000 +0530">
-    <title lang="en">Top Stories</title>
-    <desc lang="en">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
-    <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p18373675_b_h9_aa.jpg?lock=880x660" />
-  </programme>
-  <programme channel="WION.in" start="20261218013000 +0530" stop="20261218020000 +0530">
-    <title lang="en">Wion Pulse</title>
-    <desc lang="en">The host shares a detailed analysis of the latest news stories from various spheres including political and socio-economic issues from across the globe.</desc>
-    <category lang="en">Variety</category>
-    <icon src="https://dtli.tmsimg.com/assets/p23844063_b_h9_aa.jpg?lock=880x660" />
-  </programme>
-  <programme channel="WION.in" start="20261218020000 +0530" stop="20261218023000 +0530">
-    <title lang="en">Top Stories</title>
-    <desc lang="en">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
-    <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p18373675_b_h9_aa.jpg?lock=880x660" />
-  </programme>
-  <programme channel="WION.in" start="20261218023000 +0530" stop="20261218030000 +0530">
-    <title lang="en">WION Dispatch</title>
-    <desc lang="en">The host presents the latest political, social, sports and economic updates and speaks about the recent developments from around the world.</desc>
-    <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p18373714_b_h9_ab.jpg?lock=880x660" />
-  </programme>
-  <programme channel="WION.in" start="20261218030000 +0530" stop="20261218033000 +0530">
-    <title lang="en">Race To Power</title>
-    <desc lang="en">The host sheds light on the latest global news updates and developments pertaining to politics, economy and sociocultural affairs.</desc>
-    <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p25936778_b_h9_ac.jpg?lock=880x660" />
-  </programme>
-  <programme channel="WION.in" start="20261218033000 +0530" stop="20261218040000 +0530">
-    <title lang="en">Race To Power</title>
-    <desc lang="en">The host sheds light on the latest global news updates and developments pertaining to politics, economy and sociocultural affairs.</desc>
-    <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p25936778_b_h9_ac.jpg?lock=880x660" />
-  </programme>
-  <programme channel="WION.in" start="20261218040000 +0530" stop="20261218043000 +0530">
-    <title lang="en">Wion Defence Pulse</title>
-    <desc lang="en">The presenter provides an in-depth evaluation of global political and economic affairs. Key social stories from around the world are also examined during the broadcast.</desc>
-    <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p34022364_b_h9_aa.jpg?lock=880x660" />
-  </programme>
-  <programme channel="WION.in" start="20261218043000 +0530" stop="20261218050000 +0530">
-    <title lang="en">Wion Fineprint</title>
-    <desc lang="en">The host, a professional journalist, presents an in-depth analysis of international news and developments regarding social and economic issues.</desc>
-    <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p18373716_b_h9_aa.jpg?lock=880x660" />
-  </programme>
-  <programme channel="WION.in" start="20261218050000 +0530" stop="20261218053000 +0530">
-    <title lang="en">Wion Pulse</title>
-    <desc lang="en">The host shares a detailed analysis of the latest news stories from various spheres including political and socio-economic issues from across the globe.</desc>
-    <category lang="en">Variety</category>
-    <icon src="https://dtli.tmsimg.com/assets/p23844063_b_h9_aa.jpg?lock=880x660" />
-  </programme>
-  <programme channel="WION.in" start="20261218053000 +0530" stop="20261218060000 +0530">
-    <title lang="en">Top Stories</title>
-    <desc lang="en">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
-    <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p18373675_b_h9_aa.jpg?lock=880x660" />
-  </programme>
-  <programme channel="WION.in" start="20261218060000 +0530" stop="20261218063000 +0530">
-    <title lang="en">Gravitas</title>
-    <desc lang="en">The host provides a concise overview and in-depth analysis of social, political and economic news stories from around the world.</desc>
-    <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p18373232_b_h9_ab.jpg?lock=880x660" />
-  </programme>
-  <programme channel="WION.in" start="20261218063000 +0530" stop="20261218070000 +0530">
-    <title lang="en">Gravitas</title>
-    <desc lang="en">The host provides a concise overview and in-depth analysis of social, political and economic news stories from around the world.</desc>
-    <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p18373232_b_h9_ab.jpg?lock=880x660" />
-  </programme>
-  <programme channel="WION.in" start="20261218070000 +0530" stop="20261218073000 +0530">
-    <title lang="en">Top Stories</title>
-    <desc lang="en">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
-    <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p18373675_b_h9_aa.jpg?lock=880x660" />
-  </programme>
-  <programme channel="WION.in" start="20261218073000 +0530" stop="20261218080000 +0530">
-    <title lang="en">World DNA</title>
-    <desc lang="en">The host shares detailed economic and sociopolitical updates from Asia and sheds light on significant national and international events.</desc>
-    <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p24649309_b_h9_ab.jpg?lock=880x660" />
-  </programme>
-  <programme channel="WION.in" start="20261218080000 +0530" stop="20261218083000 +0530">
-    <title lang="en">World DNA</title>
-    <desc lang="en">The host shares detailed economic and sociopolitical updates from Asia and sheds light on significant national and international events.</desc>
-    <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p24649309_b_h9_ab.jpg?lock=880x660" />
-  </programme>
-  <programme channel="WION.in" start="20261218083000 +0530" stop="20261218090000 +0530">
-    <title lang="en">Speed News</title>
-    <desc lang="en">The host presents a quick update on the top stories of the day ranging from politics and business to sports and entertainment.</desc>
-    <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p21968651_b_h9_ab.jpg?lock=880x660" />
-  </programme>
-  <programme channel="WION.in" start="20261218090000 +0530" stop="20261218093000 +0530">
-    <title lang="en">Top Stories</title>
-    <desc lang="en">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
-    <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p18373675_b_h9_aa.jpg?lock=880x660" />
-  </programme>
-  <programme channel="WION.in" start="20261218093000 +0530" stop="20261218100000 +0530">
-    <title lang="en">World Business Watch</title>
-    <desc lang="en">The host presents information pertaining to business and economic developments from around the world and provides updates on current events.</desc>
-    <category lang="en">Bus./financial</category>
-    <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p21001737_b_h9_ab.jpg?lock=880x660" />
-  </programme>
   <programme channel="WION.in" start="20261218100000 +0530" stop="20261218103000 +0530">
     <title lang="en">Top Stories</title>
     <desc lang="en">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
@@ -4609,144 +4327,158 @@
     <category lang="en">Variety</category>
     <icon src="https://dtli.tmsimg.com/assets/p23844063_b_h9_aa.jpg?lock=880x660" />
   </programme>
+  <programme channel="WION.in" start="20261218223000 +0530" stop="20261218230000 +0530">
+    <title lang="en">Wion Fineprint</title>
+    <desc lang="en">The host, a professional journalist, presents an in-depth analysis of international news and developments regarding social and economic issues.</desc>
+    <category lang="en">News</category>
+    <icon src="https://dtli.tmsimg.com/assets/p18373716_b_h9_aa.jpg?lock=880x660" />
+  </programme>
+  <programme channel="WION.in" start="20261218230000 +0530" stop="20261218233000 +0530">
+    <title lang="en">Top Stories</title>
+    <desc lang="en">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+    <category lang="en">News</category>
+    <icon src="https://dtli.tmsimg.com/assets/p18373675_b_h9_aa.jpg?lock=880x660" />
+  </programme>
+  <programme channel="WION.in" start="20261218233000 +0530" stop="20261219000000 +0530">
+    <title lang="en">Wion Pulse</title>
+    <desc lang="en">The host shares a detailed analysis of the latest news stories from various spheres including political and socio-economic issues from across the globe.</desc>
+    <category lang="en">Variety</category>
+    <icon src="https://dtli.tmsimg.com/assets/p23844063_b_h9_aa.jpg?lock=880x660" />
+  </programme>
+  <programme channel="WION.in" start="20261219000000 +0530" stop="20261219003000 +0530">
+    <title lang="en">Top Stories</title>
+    <desc lang="en">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+    <category lang="en">News</category>
+    <icon src="https://dtli.tmsimg.com/assets/p18373675_b_h9_aa.jpg?lock=880x660" />
+  </programme>
+  <programme channel="WION.in" start="20261219003000 +0530" stop="20261219010000 +0530">
+    <title lang="en">Wion Live Broadcast from USA</title>
+    <desc lang="en">The host presents the latest news updates and developments pertaining to significant social, political and economic events from the USA, live.</desc>
+    <category lang="en">News</category>
+    <icon src="https://dtli.tmsimg.com/assets/p20728114_b_h9_ab.jpg?lock=880x660" />
+  </programme>
+  <programme channel="WION.in" start="20261219010000 +0530" stop="20261219013000 +0530">
+    <title lang="en">Wion Pulse</title>
+    <desc lang="en">The host shares a detailed analysis of the latest news stories from various spheres including political and socio-economic issues from across the globe.</desc>
+    <category lang="en">Variety</category>
+    <icon src="https://dtli.tmsimg.com/assets/p23844063_b_h9_aa.jpg?lock=880x660" />
+  </programme>
+  <programme channel="WION.in" start="20261219013000 +0530" stop="20261219020000 +0530">
+    <title lang="en">Gravitas</title>
+    <desc lang="en">The host provides a concise overview and in-depth analysis of social, political and economic news stories from around the world.</desc>
+    <category lang="en">News</category>
+    <icon src="https://dtli.tmsimg.com/assets/p18373232_b_h9_ab.jpg?lock=880x660" />
+  </programme>
+  <programme channel="WION.in" start="20261219020000 +0530" stop="20261219023000 +0530">
+    <title lang="en">Gravitas</title>
+    <desc lang="en">The host provides a concise overview and in-depth analysis of social, political and economic news stories from around the world.</desc>
+    <category lang="en">News</category>
+    <icon src="https://dtli.tmsimg.com/assets/p18373232_b_h9_ab.jpg?lock=880x660" />
+  </programme>
+  <programme channel="WION.in" start="20261219023000 +0530" stop="20261219030000 +0530">
+    <title lang="en">Top Stories</title>
+    <desc lang="en">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+    <category lang="en">News</category>
+    <icon src="https://dtli.tmsimg.com/assets/p18373675_b_h9_aa.jpg?lock=880x660" />
+  </programme>
+  <programme channel="WION.in" start="20261219030000 +0530" stop="20261219033000 +0530">
+    <title lang="en">Race To Power</title>
+    <desc lang="en">The host sheds light on the latest global news updates and developments pertaining to politics, economy and sociocultural affairs.</desc>
+    <category lang="en">News</category>
+    <icon src="https://dtli.tmsimg.com/assets/p25936778_b_h9_ac.jpg?lock=880x660" />
+  </programme>
+  <programme channel="WION.in" start="20261219033000 +0530" stop="20261219040000 +0530">
+    <title lang="en">WION Dispatch</title>
+    <desc lang="en">The host presents the latest political, social, sports and economic updates and speaks about the recent developments from around the world.</desc>
+    <category lang="en">News</category>
+    <icon src="https://dtli.tmsimg.com/assets/p18373714_b_h9_ab.jpg?lock=880x660" />
+  </programme>
+  <programme channel="WION.in" start="20261219040000 +0530" stop="20261219043000 +0530">
+    <title lang="en">Top Stories</title>
+    <desc lang="en">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+    <category lang="en">News</category>
+    <icon src="https://dtli.tmsimg.com/assets/p18373675_b_h9_aa.jpg?lock=880x660" />
+  </programme>
+  <programme channel="WION.in" start="20261219043000 +0530" stop="20261219050000 +0530">
+    <title lang="en">Wion Fineprint</title>
+    <desc lang="en">The host, a professional journalist, presents an in-depth analysis of international news and developments regarding social and economic issues.</desc>
+    <category lang="en">News</category>
+    <icon src="https://dtli.tmsimg.com/assets/p18373716_b_h9_aa.jpg?lock=880x660" />
+  </programme>
+  <programme channel="WION.in" start="20261219050000 +0530" stop="20261219053000 +0530">
+    <title lang="en">Wion Pulse</title>
+    <desc lang="en">The host shares a detailed analysis of the latest news stories from various spheres including political and socio-economic issues from across the globe.</desc>
+    <category lang="en">Variety</category>
+    <icon src="https://dtli.tmsimg.com/assets/p23844063_b_h9_aa.jpg?lock=880x660" />
+  </programme>
+  <programme channel="WION.in" start="20261219053000 +0530" stop="20261219060000 +0530">
+    <title lang="en">The West Asia Post</title>
+    <desc lang="en">The host presents an in-depth analysis of the latest updates about the political and socio-economic developments of West Asia.</desc>
+    <category lang="en">Newsmagazine</category>
+    <category lang="en">News</category>
+    <icon src="https://dtli.tmsimg.com/assets/p18872767_b_h9_aa.jpg?lock=880x660" />
+  </programme>
+  <programme channel="WION.in" start="20261219060000 +0530" stop="20261219063000 +0530">
+    <title lang="en">Gravitas</title>
+    <desc lang="en">The host provides a concise overview and in-depth analysis of social, political and economic news stories from around the world.</desc>
+    <category lang="en">News</category>
+    <icon src="https://dtli.tmsimg.com/assets/p18373232_b_h9_ab.jpg?lock=880x660" />
+  </programme>
+  <programme channel="WION.in" start="20261219063000 +0530" stop="20261219070000 +0530">
+    <title lang="en">Gravitas</title>
+    <desc lang="en">The host provides a concise overview and in-depth analysis of social, political and economic news stories from around the world.</desc>
+    <category lang="en">News</category>
+    <icon src="https://dtli.tmsimg.com/assets/p18373232_b_h9_ab.jpg?lock=880x660" />
+  </programme>
+  <programme channel="WION.in" start="20261219070000 +0530" stop="20261219073000 +0530">
+    <title lang="en">Top Stories</title>
+    <desc lang="en">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+    <category lang="en">News</category>
+    <icon src="https://dtli.tmsimg.com/assets/p18373675_b_h9_aa.jpg?lock=880x660" />
+  </programme>
+  <programme channel="WION.in" start="20261219073000 +0530" stop="20261219080000 +0530">
+    <title lang="en">World DNA</title>
+    <desc lang="en">The host shares detailed economic and sociopolitical updates from Asia and sheds light on significant national and international events.</desc>
+    <category lang="en">News</category>
+    <icon src="https://dtli.tmsimg.com/assets/p24649309_b_h9_ab.jpg?lock=880x660" />
+  </programme>
+  <programme channel="WION.in" start="20261219080000 +0530" stop="20261219083000 +0530">
+    <title lang="en">Top Stories</title>
+    <desc lang="en">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+    <category lang="en">News</category>
+    <icon src="https://dtli.tmsimg.com/assets/p18373675_b_h9_aa.jpg?lock=880x660" />
+  </programme>
+  <programme channel="WION.in" start="20261219083000 +0530" stop="20261219090000 +0530">
+    <title lang="en">Top Stories</title>
+    <desc lang="en">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+    <category lang="en">News</category>
+    <icon src="https://dtli.tmsimg.com/assets/p18373675_b_h9_aa.jpg?lock=880x660" />
+  </programme>
+  <programme channel="WION.in" start="20261219090000 +0530" stop="20261219093000 +0530">
+    <title lang="en">Top Stories</title>
+    <desc lang="en">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+    <category lang="en">News</category>
+    <icon src="https://dtli.tmsimg.com/assets/p18373675_b_h9_aa.jpg?lock=880x660" />
+  </programme>
+  <programme channel="WION.in" start="20261219093000 +0530" stop="20261219100000 +0530">
+    <title lang="en">World Business Watch</title>
+    <desc lang="en">The host presents information pertaining to business and economic developments from around the world and provides updates on current events.</desc>
+    <category lang="en">Bus./financial</category>
+    <category lang="en">News</category>
+    <icon src="https://dtli.tmsimg.com/assets/p21001737_b_h9_ab.jpg?lock=880x660" />
+  </programme>
+  <programme channel="WION.in" start="20261219100000 +0530" stop="20261219103000 +0530">
+    <title lang="en">Top Stories</title>
+    <desc lang="en">The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
+    <category lang="en">News</category>
+    <icon src="https://dtli.tmsimg.com/assets/p18373675_b_h9_aa.jpg?lock=880x660" />
+  </programme>
   <channel id="Rialto.nz">
     <display-name lang="en">Rialto</display-name>
     <icon src="https://images.skyone.co.nz/contentful/dcojl03mw8gy/1PCTiXshgnq3uzQ6iNy4bI/d508329c01275f2a44184be0cccf046b/Rialto.png" />
     <icon src="https://images.skyone.co.nz/contentful/dcojl03mw8gy/1PCTiXshgnq3uzQ6iNy4bI/d508329c01275f2a44184be0cccf046b/Rialto.png" />
     <url>http://www.sky.co.nz</url>
   </channel>
-  <programme start="20261217104500 +0000" stop="20261217122500 +0000" channel="Rialto.nz">
-    <title lang="en">One From The Heart</title>
-    <desc lang="en">A couple decide to part ways, but their search for romance brings them back together. 1981. USA, France. Director: Francis Ford Coppola. Starring: Frederic Forrest, Teri Garr.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261217122500 +0000" stop="20261217132000 +0000" channel="Rialto.nz">
-    <title lang="en">Beyond</title>
-    <desc lang="en">1/1. The discovery of a mass grave near Poland's border uncovers a decade long murder spree. 2022. Germany. Director: Adolfo J. Kolmerer. Starring: Julius Gause, Robert Glatzeder.</desc>
-    <category lang="en">Episode</category>
-    <category lang="en">Series</category>
-    <rating system="BSA">
-      <value>16</value>
-    </rating>
-  </programme>
-  <programme start="20261217132000 +0000" stop="20261217141000 +0000" channel="Rialto.nz">
-    <title lang="en">Beyond</title>
-    <desc lang="en">1/2. Maggie believes that the truth lies in her and her childhood-friend Adrian's shared past. 2024. Germany. Director: Adolfo J. Kolmerer. Starring: Maximilian Ehrenreich, Julius Gause.</desc>
-    <category lang="en">Episode</category>
-    <category lang="en">Series</category>
-    <rating system="BSA">
-      <value>16</value>
-    </rating>
-  </programme>
-  <programme start="20261217141000 +0000" stop="20261217150500 +0000" channel="Rialto.nz">
-    <title lang="en">Beyond</title>
-    <desc lang="en">1/3. Determined to find proof that her brother is still alive, Maggie crosses the border into Poland. 2024. Germany. Director: Christian Alvart. Starring: Dominik Schiefner, Maximilian Ehrenreich.</desc>
-    <category lang="en">Episode</category>
-    <category lang="en">Series</category>
-    <rating system="BSA">
-      <value>16</value>
-    </rating>
-  </programme>
-  <programme start="20261217150500 +0000" stop="20261217160500 +0000" channel="Rialto.nz">
-    <title lang="en">Beyond</title>
-    <desc lang="en">1/4. Summer 1990 a shady man, Liliom, presents Kai with an offer to live with his 'real family'. 2024. Germany. Director: Christian Alvart. Starring: Maximilian Ehrenreich, Julius Gause.</desc>
-    <category lang="en">Episode</category>
-    <category lang="en">Series</category>
-    <rating system="BSA">
-      <value>16</value>
-    </rating>
-  </programme>
-  <programme start="20261217160500 +0000" stop="20261217174000 +0000" channel="Rialto.nz">
-    <title lang="en">Copan</title>
-    <desc lang="en">In a country torn apart by corruption, the Copan building and it's inhabitants are a beacon of everything Brazil stands. 2025. Brazil, France. Director: Carine Wallauer.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>M</value>
-    </rating>
-  </programme>
-  <programme start="20261217174000 +0000" stop="20261217191500 +0000" channel="Rialto.nz">
-    <title lang="en">Jane Austen Wrecked My Life</title>
-    <desc lang="en">Agathe longs for connection but her idea of love has been set too high by her favourite author. 2024. France. Director: Laura Piani. Starring: Camille Rutherford, Pablo Pauly.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>M</value>
-    </rating>
-  </programme>
-  <programme start="20261217191500 +0000" stop="20261217211500 +0000" channel="Rialto.nz">
-    <title lang="en">The Cats Of Gokogu Shrine</title>
-    <desc lang="en">A cat colony inhabits a Shinto shrine in Japan, their presence is disputed by many. Filmmaker Kazuhiro Soda documents their coexistence. 2024. Japan. Director: Kazuhiro Soda.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme start="20261217211500 +0000" stop="20261217213500 +0000" channel="Rialto.nz">
-    <title lang="en">Search For Hawaiki</title>
-    <desc lang="en">After being released into his younger brother's care, Fable endeavours to find inner peace by embracing his past. 2024. NZ. Director: Fredrick Pokai. Starring: Maaka Pohatu, Kali Kopae.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>M</value>
-    </rating>
-  </programme>
-  <programme start="20261217213500 +0000" stop="20261217231000 +0000" channel="Rialto.nz">
-    <title lang="en">The Outsiders</title>
-    <desc lang="en">A member of a rival gang accidentally kills a member of the other, deepening the divide. 1983. USA, France. Director: Francis Ford Coppola. Starring: C. Thomas Howell, Matt Dillon.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>M</value>
-    </rating>
-  </programme>
-  <programme start="20261217231000 +0000" stop="20261218005000 +0000" channel="Rialto.nz">
-    <title lang="en">Can You Bring It: Bill T. Jones And D-Man In The Waters</title>
-    <desc lang="en">D-Man In The Waters. Young dancers embody the works of Bill T. Jones' Tour de force ballet \"D-Man in the Waters'. 2020. USA. Directors: Tom Hurwitz, Rosalynde LeBlanc.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>M</value>
-    </rating>
-  </programme>
-  <programme start="20261218005000 +0000" stop="20261218023000 +0000" channel="Rialto.nz">
-    <title lang="en">One From The Heart</title>
-    <desc lang="en">A couple decide to part ways, but their search for romance brings them back together. 1981. USA, France. Director: Francis Ford Coppola. Starring: Frederic Forrest, Teri Garr.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261218023000 +0000" stop="20261218041000 +0000" channel="Rialto.nz">
-    <title lang="en">Copan</title>
-    <desc lang="en">In a country torn apart by corruption, the Copan building and it's inhabitants are a beacon of everything Brazil stands. 2025. Brazil, France. Director: Carine Wallauer.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>M</value>
-    </rating>
-  </programme>
-  <programme start="20261218041000 +0000" stop="20261218055500 +0000" channel="Rialto.nz">
-    <title lang="en">I Was A Stranger</title>
-    <desc lang="en">Five strangers lives intertwine when one desperate choice snowballs on the Mediterranean. 2024. Jordan, Palestine. Director: Brandt Anderson. Starring: Yasmine Al Massri, Yahya Mahayni.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>M</value>
-    </rating>
-  </programme>
-  <programme start="20261218055500 +0000" stop="20261218073000 +0000" channel="Rialto.nz">
-    <title lang="en">Luka</title>
-    <desc lang="en">A young ambitious soldier posts up in a fort where men have been waiting in vain for a mythical enemy. 2023. Belgium, Italy. Director: Jessica Woodworth. Starring: Jonas Smulders, Geraldine Chaplin.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261218073000 +0000" stop="20261218092500 +0000" channel="Rialto.nz">
-    <title lang="en">Radioactive</title>
-    <desc lang="en">A retelling of the story of Marie Curie, whose discovery of new radioactive elements could spell disaster. 2019. UK, France. Director: Marjane Satrapi. Starring: Rosamund Pike,Yvette Feuer.</desc>
-    <category lang="en">Episode</category>
-    <rating system="BSA">
-      <value>M</value>
-    </rating>
-  </programme>
   <programme start="20261218092500 +0000" stop="20261218111000 +0000" channel="Rialto.nz">
     <title lang="en">Lollipop</title>
     <desc lang="en">Fresh out of prison, Molly tries desperately to regain custody of her children, an old friend fans her flame. 2024. UK. Director: Daisy-May Hudson. Starring: Posy Sterling, Idil Ahmed.</desc>
@@ -5117,6 +4849,143 @@
     <category lang="en">Episode</category>
     <rating system="BSA">
       <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261221013000 +0000" stop="20261221014500 +0000" channel="Rialto.nz">
+    <title lang="en">Cold Feet</title>
+    <desc lang="en">A continuous take following a bride-to-be who is having doubts just before she walks down the aisle. 2024. NZ. Director: Isla Macleod. Starring: Mele Toli, Ryan O'Kane.</desc>
+    <category lang="en">Episode</category>
+    <rating system="BSA">
+      <value>M</value>
+    </rating>
+  </programme>
+  <programme start="20261221014500 +0000" stop="20261221035000 +0000" channel="Rialto.nz">
+    <title lang="en">Truth &amp; Treason</title>
+    <desc lang="en">As the Gestapo closes its fist around the truth, a boy must decide what it means to be a good German. 2025. Lithuania, USA. Director: Matt Whitaker. Starring: Rupert Evans, Ewan Horrocks.</desc>
+    <category lang="en">Episode</category>
+    <rating system="BSA">
+      <value>M</value>
+    </rating>
+  </programme>
+  <programme start="20261221035000 +0000" stop="20261221054000 +0000" channel="Rialto.nz">
+    <title lang="en">Meet The Leroys</title>
+    <desc lang="en">In order to quell marriage troubles, a man takes his wife and kids on a trip down memory lane. 2024. France. Director: Florent Bernard. Starring: Charlotte Gainsbourg, Jose Garcia.</desc>
+    <category lang="en">Episode</category>
+    <rating system="BSA">
+      <value>M</value>
+    </rating>
+  </programme>
+  <programme start="20261221054000 +0000" stop="20261221055500 +0000" channel="Rialto.nz">
+    <title lang="en">Cold Feet</title>
+    <desc lang="en">A continuous take following a bride-to-be who is having doubts just before she walks down the aisle. 2024. NZ. Director: Isla Macleod. Starring: Mele Toli, Ryan O'Kane.</desc>
+    <category lang="en">Episode</category>
+    <rating system="BSA">
+      <value>M</value>
+    </rating>
+  </programme>
+  <programme start="20261221055500 +0000" stop="20261221073000 +0000" channel="Rialto.nz">
+    <title lang="en">Can You Bring It: Bill T. Jones And D-Man In The Waters</title>
+    <desc lang="en">D-Man In The Waters. Young dancers embody the works of Bill T. Jones' Tour de force ballet \"D-Man in the Waters'. 2020. USA. Directors: Tom Hurwitz, Rosalynde LeBlanc.</desc>
+    <category lang="en">Episode</category>
+    <rating system="BSA">
+      <value>M</value>
+    </rating>
+  </programme>
+  <programme start="20261221073000 +0000" stop="20261221092000 +0000" channel="Rialto.nz">
+    <title lang="en">Primavera</title>
+    <desc lang="en">A talented violinist gets a new chance at life under the mentorship of Antonio Vivaldi. 2025. Italy, France. Director: Damiano Michieletto. Starring: Michele Riondino, Tecla Insolia.</desc>
+    <category lang="en">Episode</category>
+    <rating system="BSA">
+      <value>M</value>
+    </rating>
+  </programme>
+  <programme start="20261221092000 +0000" stop="20261221101500 +0000" channel="Rialto.nz">
+    <title lang="en">Beyond</title>
+    <desc lang="en">2/6. The siblings fall for Quito's trap, he attempts to sway Vera and Kai to join his revolt. 2026. Germany. Director: Christian Alvart, Adolfo J. Kolmerer. Starring: Miguel Álvarez, Victor Baston.</desc>
+    <category lang="en">Episode</category>
+    <category lang="en">Series</category>
+    <rating system="BSA">
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261221101500 +0000" stop="20261221113000 +0000" channel="Rialto.nz">
+    <title lang="en">White Man Walking</title>
+    <desc lang="en">Following the murder of George Floyd, Rob Bliss embarks on a grueling 1500 mile walk through the southern states of America. 2025. USA. Directors: Denise Alder, Rob Bliss.</desc>
+    <category lang="en">Episode</category>
+    <rating system="BSA">
+      <value>M</value>
+    </rating>
+  </programme>
+  <programme start="20261221113000 +0000" stop="20261221131000 +0000" channel="Rialto.nz">
+    <title lang="en">The Thing With Feathers</title>
+    <desc lang="en">A recently widowed father's life derails when a feathered figure begins stalking him. 2025. Brazil, France. Director: Dylan Southern. Starring: Benedict Cumberbatch, Sam Spruell.</desc>
+    <category lang="en">Episode</category>
+    <rating system="BSA">
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261221131000 +0000" stop="20261221143000 +0000" channel="Rialto.nz">
+    <title lang="en">Yurlu Country</title>
+    <desc lang="en">An ode to Country, and a profound account of one Aboriginal elder's final year spent trying to preserve his culture and heal his homeland. 2025. Australia. Director: Yaara Bou Melhem.</desc>
+    <category lang="en">Episode</category>
+    <rating system="BSA">
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20261221143000 +0000" stop="20261221161500 +0000" channel="Rialto.nz">
+    <title lang="en">Meet The Leroys</title>
+    <desc lang="en">In order to quell marriage troubles, a man takes his wife and kids on a trip down memory lane. 2024. France. Director: Florent Bernard. Starring: Charlotte Gainsbourg, Jose Garcia.</desc>
+    <category lang="en">Episode</category>
+    <rating system="BSA">
+      <value>M</value>
+    </rating>
+  </programme>
+  <programme start="20261221161500 +0000" stop="20261221175000 +0000" channel="Rialto.nz">
+    <title lang="en">Can You Bring It: Bill T. Jones And D-Man In The Waters</title>
+    <desc lang="en">D-Man In The Waters. Young dancers embody the works of Bill T. Jones' Tour de force ballet \"D-Man in the Waters'. 2020. USA. Directors: Tom Hurwitz, Rosalynde LeBlanc.</desc>
+    <category lang="en">Episode</category>
+    <rating system="BSA">
+      <value>M</value>
+    </rating>
+  </programme>
+  <programme start="20261221175000 +0000" stop="20261221194000 +0000" channel="Rialto.nz">
+    <title lang="en">Primavera</title>
+    <desc lang="en">A talented violinist gets a new chance at life under the mentorship of Antonio Vivaldi. 2025. Italy, France. Director: Damiano Michieletto. Starring: Michele Riondino, Tecla Insolia.</desc>
+    <category lang="en">Episode</category>
+    <rating system="BSA">
+      <value>M</value>
+    </rating>
+  </programme>
+  <programme start="20261221194000 +0000" stop="20261221205500 +0000" channel="Rialto.nz">
+    <title lang="en">White Man Walking</title>
+    <desc lang="en">Following the murder of George Floyd, Rob Bliss embarks on a grueling 1500 mile walk through the southern states of America. 2025. USA. Directors: Denise Alder, Rob Bliss.</desc>
+    <category lang="en">Episode</category>
+    <rating system="BSA">
+      <value>M</value>
+    </rating>
+  </programme>
+  <programme start="20261221205500 +0000" stop="20261221210500 +0000" channel="Rialto.nz">
+    <title lang="en">The Sea Inside Her</title>
+    <desc lang="en">Grandma must keep her Grandchild safe as her biggest fears try to interrupt their bedtime routine. 2024. NZ. Starring: Mateo Cruz, Alex Leonhartsburger. Directors: Alyx Duncan.</desc>
+    <category lang="en">Episode</category>
+    <rating system="BSA">
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20261221210500 +0000" stop="20261221224500 +0000" channel="Rialto.nz">
+    <title lang="en">The Thing With Feathers</title>
+    <desc lang="en">A recently widowed father's life derails when a feathered figure begins stalking him. 2025. Brazil, France. Director: Dylan Southern. Starring: Benedict Cumberbatch, Sam Spruell.</desc>
+    <category lang="en">Episode</category>
+    <rating system="BSA">
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261221224500 +0000" stop="20261222000500 +0000" channel="Rialto.nz">
+    <title lang="en">Yurlu Country</title>
+    <desc lang="en">An ode to Country, and a profound account of one Aboriginal elder's final year spent trying to preserve his culture and heal his homeland. 2025. Australia. Director: Yaara Bou Melhem.</desc>
+    <category lang="en">Episode</category>
+    <rating system="BSA">
+      <value>PG</value>
     </rating>
   </programme>
   </tv>
